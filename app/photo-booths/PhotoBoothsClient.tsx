@@ -29,7 +29,7 @@ const boothServices = [
     title: "360 Photo Booth",
     image: "/photo-booth-rental-360-cover.png",
     description:
-      "Pakistan's most exciting photobooth experience. A rotating arm captures slow-motion video from every angle for highly shareable social content.",
+      "The UK's most exciting photobooth experience. A rotating arm captures slow-motion video from every angle for highly shareable social content.",
     bullets: [
       "360-degree slow-motion video capture",
       "Custom overlays, music & branded templates",
@@ -86,7 +86,7 @@ const inclusions = [
 ];
 
 const eventTypes = [
-  { name: "Weddings & Mehndi", icon: <Heart className="w-4 h-4" /> },
+  { name: "Weddings & Receptions", icon: <Heart className="w-4 h-4" /> },
   { name: "Birthdays & Parties", icon: <PartyPopper className="w-4 h-4" /> },
   { name: "Corporate & Brands", icon: <Briefcase className="w-4 h-4" /> },
   { name: "Graduations", icon: <GraduationCap className="w-4 h-4" /> },
@@ -96,8 +96,8 @@ const eventTypes = [
 
 const faqs = [
   {
-    q: "What types of photo booths does Peek-A-Booth PK offer?",
-    a: "We offer Open Air Photo Booth, 360 Photo Booth, Vogue Magazine Photo Booth, and Digital Photo Booth for events across Karachi, Lahore, Islamabad, and Multan.",
+    q: "What types of photo booths does Peek-A-Booth UK offer?",
+    a: "We offer Open Air Photo Booth, 360 Photo Booth, Vogue Magazine Photo Booth, and Digital Photo Booth for events across London, Birmingham, Manchester, and Leeds.",
   },
   {
     q: "Do your photo booths include a print option?",
@@ -136,7 +136,7 @@ export default function PhotoBoothsClient() {
             transition={{ duration: 1.2, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
             className="text-4xl md:text-5xl lg:text-7xl font-extrabold tracking-tight mb-6 leading-[1.1]"
           >
-            Pakistan&apos;s Premium <br className="hidden md:block" />
+            UK&apos;s Premium <br className="hidden md:block" />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-brand-glow to-brand-neon">Photo Booth Collection</span>
           </motion.h1>
 
@@ -146,7 +146,7 @@ export default function PhotoBoothsClient() {
             transition={{ duration: 1.2, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
             className="text-base md:text-xl text-foreground/80 mb-10 max-w-3xl mx-auto font-light leading-relaxed"
           >
-            From viral 360 videos to high-fashion magazine covers, we bring the world&apos;s most exciting photo experiences to Karachi, Lahore, Islamabad, and Multan.
+            From viral 360 videos to high-fashion magazine covers, we bring the world&apos;s most exciting photo experiences to London, Birmingham, Manchester, and Leeds.
           </motion.p>
 
           <motion.div

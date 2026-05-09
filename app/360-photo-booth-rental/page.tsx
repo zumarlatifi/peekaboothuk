@@ -3,10 +3,10 @@ import ThreeSixtyClient from "./ThreeSixtyClient";
 import { FAQSchema, BreadcrumbSchema } from "@/components/seo/Schema";
 
 export const metadata: Metadata = {
-  title: "360 Photo Booth Rental Pakistan | Viral Slow-Motion Video",
-  description: "Book Pakistan's top 360 photo booth rental for weddings & events. Slow-motion video, branded overlays & instant sharing across all major cities.",
+  title: "360 Photo Booth Rental UK | Viral Slow-Motion Video",
+  description: "Book the UK's top 360 photo booth rental for weddings & events. Slow-motion video, branded overlays & instant sharing across all major cities.",
   alternates: {
-    canonical: "https://peekaboothpk.com/360-photo-booth-rental",
+    canonical: "https://peekaboothuk.com/360-photo-booth-rental",
   }
 };
 
@@ -18,9 +18,9 @@ const faqs = [
 ];
 
 const breadcrumbs = [
-  { name: "Home", item: "https://peekaboothpk.com" },
-  { name: "Photo Booth Rentals", item: "https://peekaboothpk.com/events" },
-  { name: "360 Video Booth", item: "https://peekaboothpk.com/360-photo-booth-rental" }
+  { name: "Home", item: "https://peekaboothuk.com" },
+  { name: "Photo Booth Rentals", item: "https://peekaboothuk.com/events" },
+  { name: "360 Video Booth", item: "https://peekaboothuk.com/360-photo-booth-rental" }
 ];
 
 export default function BoothPage360() {

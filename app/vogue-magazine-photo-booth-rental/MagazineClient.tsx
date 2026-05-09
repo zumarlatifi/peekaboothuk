@@ -14,24 +14,24 @@ const fadeUp = {
 const stagger = { hidden: {}, show: { transition: { staggerChildren: 0.12 } } };
 
 const pricing = [
-  { hours: "2 Hour", price: "75,000 PKR" },
-  { hours: "3 Hour", price: "100,000 PKR", popular: true },
-  { hours: "4 Hour", price: "125,000 PKR" },
+  { hours: "2 Hour", price: "£750" },
+  { hours: "3 Hour", price: "£1,000", popular: true },
+  { hours: "4 Hour", price: "£1,250" },
 ];
 const planFeatures = ["Illuminated Magazine Box", "Custom Cover Design", "High-Def DSLR Photos", "Instant Prints", "Digital Sharing", "Props & Attendant", "Setup & Breakdown"];
 
 const cities = [
-  { label: "Karachi", slug: "karachi-magazine-photo-booth-rental" },
-  { label: "Lahore",      slug: "lahore-magazine-photo-booth-rental" },
-  { label: "Islamabad",      slug: "islamabad-magazine-photo-booth-rental" },
-  { label: "Multan",      slug: "multan-magazine-photo-booth-rental" },
+  { label: "London", slug: "london-magazine-photo-booth-rental" },
+  { label: "Birmingham", slug: "birmingham-magazine-photo-booth-rental" },
+  { label: "Manchester", slug: "manchester-magazine-photo-booth-rental" },
+  { label: "Leeds", slug: "leeds-magazine-photo-booth-rental" },
 ];
 
 const galleryImages = [
-  { src: "/Magazine Box/vogue-magazine-photo-booth.jpg",       alt: "Magazine Booth Karachi" },
-  { src: "/Magazine Box/vogue-models-picture.jpg",        alt: "Magazine Photo Box Lahore" },
-  { src: "/Magazine Box/vogue-magazine-models.jpg",         alt: "Magazine Photo Box Islamabad" },
-  { src: "/Magazine Box/vogue-magazine-photoshot.jpg",   alt: "Magazine Photo Box Multan" },
+  { src: "/Magazine Box/vogue-magazine-photo-booth.jpg",       alt: "Magazine Booth London" },
+  { src: "/Magazine Box/vogue-models-picture.jpg",        alt: "Magazine Photo Box Birmingham" },
+  { src: "/Magazine Box/vogue-magazine-models.jpg",         alt: "Magazine Photo Box Manchester" },
+  { src: "/Magazine Box/vogue-magazine-photoshot.jpg",   alt: "Magazine Photo Box Leeds" },
 ];
 
 const galleryVideos = [
@@ -46,7 +46,7 @@ const faqs = [
   { q: "Can the magazine cover design be fully customised?", a: "Yes! We fully customise every magazine cover with your event name, date, personalised headings, colour scheme, and branding. For corporate events, we incorporate your company logo and brand identity." },
   { q: "What size are the printed magazine covers?", a: "Our prints are produced in a striking large format — perfect for display or as a framed keepsake. Contact us for specific size options." },
   { q: "How long does setup take?", a: "Our team typically requires 60–90 minutes for setup. We arrive early and have everything ready before your event begins." },
-  { q: "Is the magazine photo booth available near me?", a: "We serve Karachi, Lahore, Islamabad, and Multan. Fill out our quote form to check availability for your city and event date." },
+  { q: "Is the magazine photo booth available near me?", a: "We serve London, Birmingham, Manchester, and Leeds. Fill out our quote form to check availability for your city and event date." },
 ];
 
 export default function MagazineClient() {
@@ -55,7 +55,6 @@ export default function MagazineClient() {
   return (
     <div className="bg-black text-white">
 
-      {/* ── HERO ── */}
       {/* HERO */}
       <section className="relative h-screen flex items-center justify-center overflow-hidden pt-20">
         <div className="absolute inset-0 z-0">
@@ -109,9 +108,9 @@ export default function MagazineClient() {
                 <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </button>
             </Link>
-            <a href="tel:+923260760786" className="w-full sm:w-auto">
+            <a href="tel:+447700900077" className="w-full sm:w-auto">
               <button className="w-full bg-transparent border border-white/20 text-white font-bold text-base px-8 py-3 md:px-10 md:py-4 rounded-full hover:bg-white/10 transition-all flex items-center justify-center">
-                <Phone className="w-5 h-5 mr-2" /> +92 326 0760786
+                <Phone className="w-5 h-5 mr-2" /> +44 7700 900077
               </button>
             </a>
           </motion.div>
@@ -120,7 +119,7 @@ export default function MagazineClient() {
 
       </section>
 
-      {/* ── ABOUT ── */}
+      {/* ABOUT */}
       <section className="py-12 md:py-16 bg-black border-t border-white/5">
         <div className="container mx-auto px-6 max-w-6xl">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
@@ -137,7 +136,7 @@ export default function MagazineClient() {
                 It combines the elegance of a magic mirror photo booth with the glamour of a high-fashion editorial — and your guests absolutely love it. Often referred to as the selfie mirror photo booth or magazine photo booth, this setup creates one-of-a-kind keepsakes that your guests will treasure and share on social media.
               </p>
               <div className="grid grid-cols-2 gap-3 mb-8">
-                {["Weddings & Mehndi","Birthday Parties","Corporate Events","Brand Activations","Private Parties","Milestone Celebrations"].map(e => (
+                {["Weddings & Receptions","Birthday Parties","Corporate Events","Brand Activations","Private Parties","Milestone Celebrations"].map(e => (
                   <div key={e} className="flex items-center gap-2">
                     <div className="w-1.5 h-1.5 rounded-full bg-brand-neon shrink-0" />
                     <span className="text-white/70 text-sm">{e}</span>
@@ -146,7 +145,7 @@ export default function MagazineClient() {
               </div>
               <div className="grid grid-cols-2 gap-3">
                 {cities.map(c => (
-                  <Link key={c.label} href={c.slug === "multan-magazine-photo-booth-rental" ? "/photo-booth-rental-multan" : `/${c.label.toLowerCase()}-photo-booth-rental`} className="flex items-center gap-2 bg-white/4 border border-white/10 hover:border-brand-neon/40 rounded-xl px-4 py-3 transition-all group cursor-pointer">
+                  <Link key={c.label} href={`/photo-booth-rental-${c.label.toLowerCase()}`} className="flex items-center gap-2 bg-white/4 border border-white/10 hover:border-brand-neon/40 rounded-xl px-4 py-3 transition-all group cursor-pointer">
                     <MapPin className="w-3.5 h-3.5 text-brand-neon shrink-0" />
                     <span className="text-white/70 text-xs font-medium group-hover:text-white transition-colors">Magazine Booth Rental {c.label}</span>
                   </Link>
@@ -165,7 +164,7 @@ export default function MagazineClient() {
         </div>
       </section>
 
-      {/* ── COVER STAR / CITIES SERVED ── */}
+      {/* WHY RENT */}
       <section className="py-12 md:py-16 bg-[#050505] border-t border-white/5">
         <div className="container mx-auto px-6 max-w-6xl">
           <motion.div initial="hidden" whileInView="show" viewport={{ once:true }} variants={stagger} className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -176,10 +175,10 @@ export default function MagazineClient() {
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-neon to-brand-glow">Photo Booth Experience</span>
               </h2>
               <p className="text-white/60 text-sm leading-relaxed mb-4">
-                The Vogue Magazine Photo Booth is unlike anything else available in Pakistan's event market. While traditional booths are popular, the magazine booth is a true showstopper — guests queue up for their chance to be on the cover, and the results are absolutely stunning.
+                The Vogue Magazine Photo Booth is unlike anything else available in the UK&apos;s event market. While traditional booths are popular, the magazine booth is a true showstopper — guests queue up for their chance to be on the cover, and the results are absolutely stunning.
               </p>
               <p className="text-white/60 text-sm leading-relaxed mb-8">
-                In today's digital world, every event needs a wow moment that guests can share. The Vogue Magazine booth creates the perfect Instagram story, TikTok video, and WhatsApp share — making your event go viral organically. It produces a beautiful, high-quality printed magazine cover that every guest takes home.
+                In today&apos;s digital world, every event needs a wow moment that guests can share. The Vogue Magazine booth creates the perfect Instagram story, TikTok video, and WhatsApp share — making your event go viral organically. It produces a beautiful, high-quality printed magazine cover that every guest takes home.
               </p>
               <Link href="/get-a-quote" className="inline-flex items-center gap-2 bg-brand-neon hover:bg-brand-glow text-white px-7 py-3.5 rounded-full font-bold text-sm transition-all shadow-[0_0_25px_rgba(247,54,168,0.4)] group">
                 Check Availability <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -198,7 +197,7 @@ export default function MagazineClient() {
         </div>
       </section>
 
-      {/* ── PRICING ── */}
+      {/* PRICING */}
       <section id="pricing" className="py-12 md:py-16 bg-black border-t border-white/5">
         <div className="container mx-auto px-6 max-w-6xl">
           <motion.div initial="hidden" whileInView="show" viewport={{ once:true }} variants={stagger} className="text-center mb-12">
@@ -235,30 +234,30 @@ export default function MagazineClient() {
             <div className="absolute left-0 top-0 h-full w-1 bg-brand-neon rounded-l-[2rem]" />
             <div className="relative z-10 text-center md:text-left">
               <h3 className="text-xl md:text-2xl font-extrabold text-white mb-1">Looking for a custom package?</h3>
-              <p className="text-white/60 text-sm max-w-lg">We can fully customize our setup for your specific wedding or corporate event in Pakistan! Contact us today to get your booking started!</p>
+              <p className="text-white/60 text-sm max-w-lg">We can fully customize our setup for your specific wedding or corporate event in the UK! Contact us today to get your booking started!</p>
             </div>
-            <a href="tel:+923260760786" className="relative z-10 shrink-0 flex items-center gap-2 bg-brand-neon hover:bg-brand-glow text-white px-7 py-3.5 rounded-full font-bold text-sm transition-all shadow-[0_0_25px_rgba(247,54,168,0.4)] whitespace-nowrap">
-              <Phone className="w-4 h-4" /> +92 326 0760786
+            <a href="tel:+447700900077" className="relative z-10 shrink-0 flex items-center gap-2 bg-brand-neon hover:bg-brand-glow text-white px-7 py-3.5 rounded-full font-bold text-sm transition-all shadow-[0_0_25px_rgba(247,54,168,0.4)] whitespace-nowrap">
+              <Phone className="w-4 h-4" /> +44 7700 900077
             </a>
           </motion.div>
         </div>
       </section>
 
-      {/* ── RESERVE ── */}
+      {/* RESERVE */}
       <section className="py-12 md:py-16 bg-[#050505] border-t border-white/5">
         <div className="container mx-auto px-6 max-w-6xl">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <motion.div initial={{ opacity:0,x:-30 }} whileInView={{ opacity:1,x:0 }} viewport={{ once:true }} transition={{ duration:0.8 }}>
               <p className="text-brand-neon text-xs font-bold tracking-[0.4em] uppercase mb-3">Available Locations</p>
-              <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-4 leading-tight">Vogue Magazine Photo Booth Rental Near Me — Across Pakistan</h2>
+              <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-4 leading-tight">Vogue Magazine Photo Booth Rental Near Me — Across the UK</h2>
               <p className="text-white/60 text-sm leading-relaxed mb-8">
-                Looking for a magazine photo booth rental near you? We serve Karachi, Lahore, Islamabad, and Multan. Ready to book the Vogue Magazine Box Photo Booth for your upcoming event? Peek-A-Booth delivers a one-of-a-kind photo experience that turns guests into cover stars.
+                Looking for a magazine photo booth rental near you? We serve London, Birmingham, Manchester, and Leeds. Ready to book the Vogue Magazine Box Photo Booth for your upcoming event? Peek-A-Booth delivers a one-of-a-kind photo experience that turns guests into cover stars.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/get-a-quote" className="inline-flex items-center justify-center gap-2 bg-brand-neon hover:bg-brand-glow text-white px-7 py-3.5 rounded-full font-bold text-sm transition-all shadow-[0_0_25px_rgba(247,54,168,0.4)] group">
-                  Check Your City's Availability <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                  Check Your City&apos;s Availability <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </Link>
-                <a href="tel:+923260760786" className="inline-flex items-center justify-center gap-2 border border-white/20 hover:border-brand-neon/50 text-white px-7 py-3.5 rounded-full font-bold text-sm transition-all hover:bg-brand-neon/10">
+                <a href="tel:+447700900077" className="inline-flex items-center justify-center gap-2 border border-white/20 hover:border-brand-neon/50 text-white px-7 py-3.5 rounded-full font-bold text-sm transition-all hover:bg-brand-neon/10">
                   <Phone className="w-4 h-4" /> Call to Reserve
                 </a>
               </div>
@@ -271,14 +270,14 @@ export default function MagazineClient() {
         </div>
       </section>
 
-      {/* ── GALLERY ── */}
+      {/* GALLERY */}
       <section className="py-12 md:py-16 bg-black border-t border-white/5">
         <div className="container mx-auto px-6 max-w-6xl">
           <motion.div initial="hidden" whileInView="show" viewport={{ once:true }} variants={stagger} className="text-center mb-10">
             <motion.p variants={fadeUp} className="text-brand-neon text-xs font-bold tracking-[0.4em] uppercase mb-3">Event Clips</motion.p>
             <motion.h2 variants={fadeUp} className="text-2xl md:text-3xl font-extrabold tracking-tight mb-3">See the Vogue Magazine Photo Booth in Action</motion.h2>
             <motion.p variants={fadeUp} className="text-white/50 text-sm max-w-2xl mx-auto leading-relaxed">
-              Watch real moments from past celebrations using our Magazine Photo Booth. From luxury weddings and corporate galas to sweet 16s — guests love stepping into their own custom magazine cover.
+              Watch real moments from past celebrations using our Magazine Photo Booth. From luxury weddings and corporate galas to exclusive product launches — guests love stepping into their own custom magazine cover.
             </motion.p>
           </motion.div>
 
@@ -308,7 +307,7 @@ export default function MagazineClient() {
         </div>
       </section>
 
-      {/* ── TESTIMONIALS ── */}
+      {/* TESTIMONIALS */}
       <section className="py-12 md:py-16 bg-[#050505] border-t border-white/5">
         <div className="container mx-auto px-6 max-w-6xl">
           <div className="text-center mb-12">
@@ -320,23 +319,23 @@ export default function MagazineClient() {
               <div className="flex gap-1 mb-6">
                 {[1, 2, 3, 4, 5].map((s) => <Star key={s} className="w-4 h-4 text-brand-neon fill-brand-neon" />)}
               </div>
-              <h3 className="text-lg font-bold text-white mb-4">"The magazine booth was the highlight of our mehndi!"</h3>
-              <p className="text-white/70 text-sm leading-relaxed mb-6 italic">"I had the Vogue Magazine Photo Booth at my sister's mehndi night and it was absolutely magical. Every single guest had their photo taken and the prints were so beautiful. Peek-A-Booth PK is incredible!"</p>
-              <p className="text-brand-neon font-bold text-sm">— Zara T., Karachi</p>
+              <h3 className="text-lg font-bold text-white mb-4">&quot;The magazine booth was the highlight of our party!&quot;</h3>
+              <p className="text-white/70 text-sm leading-relaxed mb-6 italic">&quot;I had the Vogue Magazine Photo Booth at my wedding reception and it was absolutely magical. Every single guest had their photo taken and the prints were so beautiful. Peek-A-Booth UK is incredible!&quot;</p>
+              <p className="text-brand-neon font-bold text-sm">— Zara T., London</p>
             </div>
             <div className="bg-[#0a0a0a] border border-white/10 p-10 rounded-[2.5rem]">
               <div className="flex gap-1 mb-6">
                 {[1, 2, 3, 4, 5].map((s) => <Star key={s} className="w-4 h-4 text-brand-neon fill-brand-neon" />)}
               </div>
-              <h3 className="text-lg font-bold text-white mb-4">"Our clients were blown away!"</h3>
-              <p className="text-white/70 text-sm leading-relaxed mb-6 italic">"We used the magazine photo booth at our brand launch event in Lahore. The custom branding on the magazine cover was perfect and our guests were sharing the photos immediately. Outstanding quality!"</p>
-              <p className="text-brand-neon font-bold text-sm">— Kamran A., Marketing Director, Lahore</p>
+              <h3 className="text-lg font-bold text-white mb-4">&quot;Our clients were blown away!&quot;</h3>
+              <p className="text-white/70 text-sm leading-relaxed mb-6 italic">&quot;We used the magazine photo booth at our brand launch event in Birmingham. The custom branding on the magazine cover was perfect and our guests were sharing the photos immediately. Outstanding quality!&quot;</p>
+              <p className="text-brand-neon font-bold text-sm">— Kamran A., Marketing Director, Birmingham</p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* ── FAQ ── */}
+      {/* FAQ */}
       <section className="py-12 md:py-16 bg-black border-t border-white/5">
         <div className="container mx-auto px-6 max-w-4xl">
           <motion.div initial="hidden" whileInView="show" viewport={{ once:true }} variants={stagger} className="text-center mb-10">
@@ -368,8 +367,7 @@ export default function MagazineClient() {
         </div>
       </section>
 
-
-      {/* ── CONTACT ── */}
+      {/* CONTACT */}
       <Contact />
     </div>
   );

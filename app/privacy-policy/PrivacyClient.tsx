@@ -78,7 +78,7 @@ export default function PrivacyClient() {
           <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight mb-4 uppercase">
             Privacy <span className="text-brand-neon">Policy</span>
           </h1>
-          <p className="text-white/50">Last updated: {new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })} | Peek-A-Booth PK</p>
+          <p className="text-white/50">Last updated: {new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })} | Peek-A-Booth UK</p>
         </motion.div>
 
         {/* Content */}
@@ -90,7 +90,7 @@ export default function PrivacyClient() {
         >
           <div className="prose prose-invert max-w-none">
             <p className="text-lg text-white/70 leading-relaxed bg-white/5 border border-white/10 p-6 rounded-2xl">
-              Welcome to Peek-A-Booth PK. We are committed to protecting your personal information and your right to privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website (peekaboothpk.com) or use our services.
+              Welcome to Peek-A-Booth UK. We are committed to protecting your personal information and your right to privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website (peekaboothuk.com) or use our services.
             </p>
           </div>
 
@@ -132,13 +132,13 @@ export default function PrivacyClient() {
               If you have any questions about your data or wish to exercise your rights, please contact us.
             </p>
             <div className="flex flex-wrap justify-center gap-6">
-              <a href="mailto:info@peekaboothpk.com" className="flex items-center gap-3 bg-white/5 hover:bg-white/10 px-6 py-3 rounded-full transition-all border border-white/10">
+              <a href="mailto:info@peekabooth.co.uk" className="flex items-center gap-3 bg-white/5 hover:bg-white/10 px-6 py-3 rounded-full transition-all border border-white/10">
                 <Mail className="w-4 h-4 text-brand-neon" />
-                <span className="text-sm font-medium">info@peekaboothpk.com</span>
+                <span className="text-sm font-medium">info@peekabooth.co.uk</span>
               </a>
-              <a href="https://wa.me/923260760786" className="flex items-center gap-3 bg-white/5 hover:bg-white/10 px-6 py-3 rounded-full transition-all border border-white/10">
+              <a href="tel:+447700900077" className="flex items-center gap-3 bg-white/5 hover:bg-white/10 px-6 py-3 rounded-full transition-all border border-white/10">
                 <Phone className="w-4 h-4 text-brand-neon" />
-                <span className="text-sm font-medium">+92 326 0760786</span>
+                <span className="text-sm font-medium">+44 7700 900077</span>
               </a>
             </div>
           </div>

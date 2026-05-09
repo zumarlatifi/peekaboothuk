@@ -13,16 +13,16 @@ const stagger = { hidden: {}, show: { transition: { staggerChildren: 0.12 } } };
 const highlights = [
   { icon: ImgIcon, label: "GIFs & Boomerangs", desc: "Short videos and GIFs delivered instantly" },
   { icon: Sparkles, label: "DSLR or iPad Setup", desc: "Choose between professional DSLR or sleek iPad" },
-  { icon: Share2, label: "Instant WhatsApp Sharing", desc: "Delivered via WhatsApp, email, or AirDrop in seconds" },
+  { icon: Share2, label: "Instant Digital Sharing", desc: "Delivered via text, email, or AirDrop in seconds" },
   { icon: Wifi, label: "Eco-Friendly", desc: "100% digital media, no paper waste or printing required" },
 ];
 
 const planFeatures = ["Unlimited Pictures", "Instant Sharing", "Personalized Pictures", "Party Themed Props", "Standard Backdrop", "Standard Lighting Kit", "Friendly Attendant"];
 
 const pricing = [
-  { hours: "2 Hour", price: "25,000 PKR" },
-  { hours: "3 Hour", price: "35,000 PKR", popular: true },
-  { hours: "4 Hour", price: "40,000 PKR" },
+  { hours: "2 Hour", price: "£250" },
+  { hours: "3 Hour", price: "£350", popular: true },
+  { hours: "4 Hour", price: "£400" },
 ];
 
 const videos = [
@@ -40,7 +40,7 @@ const gallery = [
 ];
 
 const faqs = [
-  { q: "What is the difference between a digital photo booth and a traditional photo booth?", a: "A traditional photo booth prints photos on the spot, while a digital photo booth delivers all media digitally to guests' phones via WhatsApp, email, or AirDrop. Digital booths offer more versatility — including GIFs, boomerangs, and filters — and are more flexible and portable." },
+  { q: "What is the difference between a digital photo booth and a traditional photo booth?", a: "A traditional photo booth prints photos on the spot, while a digital photo booth delivers all media digitally to guests' phones via text, email, or AirDrop. Digital booths offer more versatility — including GIFs, boomerangs, and filters — and are more flexible and portable." },
   { q: "Does the digital photo booth include an attendant?", a: "Yes! Every rental includes a dedicated professional attendant who manages the booth, assists guests, and ensures smooth operation throughout your event." },
   { q: "Can the digital booth be customised with our branding?", a: "Absolutely. We create custom digital overlays, frames, and templates for every client. Corporate clients can add logos, brand colours, and event messaging to every photo." },
   { q: "What is an iPad photo booth rental?", a: "An iPad photo booth uses a tablet-based setup that allows guests to interact directly with the screen, choose filters, and receive their photos instantly. It's portable, sleek, and ideal for events where a minimal-footprint setup is preferred." },
@@ -85,7 +85,7 @@ export default function DigitalClient() {
               Digital Photo Booth
             </span>{" "}
             <br className="hidden md:block" />
-            Rental in Pakistan
+            Rental in the UK
           </motion.h1>
 
           <motion.p
@@ -94,7 +94,7 @@ export default function DigitalClient() {
             transition={{ duration: 1.2, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
             className="text-base md:text-xl text-foreground/80 mb-10 max-w-3xl mx-auto font-light leading-relaxed"
           >
-            Welcome to the future of photo booth entertainment! Our Digital Photo Booth Rental is the most modern, versatile, and tech-forward photo booth experience available in Pakistan.
+            Welcome to the future of photo booth entertainment! Our Digital Photo Booth Rental is the most modern, versatile, and tech-forward photo booth experience available in the UK.
           </motion.p>
 
           <motion.div
@@ -109,9 +109,9 @@ export default function DigitalClient() {
                 <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </button>
             </Link>
-            <a href="tel:+923260760786" className="w-full sm:w-auto">
+            <a href="tel:+447700900077" className="w-full sm:w-auto">
               <button className="w-full bg-transparent border border-white/20 text-white font-bold text-base px-8 py-3 md:px-10 md:py-4 rounded-full hover:bg-white/10 transition-all flex items-center justify-center">
-                <Phone className="w-5 h-5 mr-2" /> +92 326 0760786
+                <Phone className="w-5 h-5 mr-2" /> +44 7700 900077
               </button>
             </a>
           </motion.div>
@@ -131,10 +131,10 @@ export default function DigitalClient() {
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-neon to-brand-glow">Digital Photo Booth?</span>
               </h2>
               <p className="text-white/60 text-sm leading-relaxed mb-8">
-                A digital photo booth is a modern photo station that captures high-resolution photos, GIFs, boomerangs, and short video clips — all delivered instantly to your guests digitally. Unlike traditional photo booths that print photos on the spot, our digital booth delivers all media directly to guests' phones via WhatsApp, email, or AirDrop. We offer two configurations: a professional DSLR photo booth setup for premium image quality, and a sleek, portable iPad photo booth perfectly suited for social media sharing.
+                A digital photo booth is a modern photo station that captures high-resolution photos, GIFs, boomerangs, and short video clips — all delivered instantly to your guests digitally. Unlike traditional photo booths that print photos on the spot, our digital booth delivers all media directly to guests' phones via QR code, text, email, or AirDrop. We offer two configurations: a professional DSLR photo booth setup for premium image quality, and a sleek, portable iPad photo booth perfectly suited for social media sharing.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                {["Instant WhatsApp Sharing", "Custom Branded Overlays", "GIFs & Boomerangs", "DSLR or iPad Setup", "Fully Portable", "Eco-Friendly"].map(f => (
+                {["Instant QR Sharing", "Custom Branded Overlays", "GIFs & Boomerangs", "DSLR or iPad Setup", "Fully Portable", "Eco-Friendly"].map(f => (
                   <div key={f} className="flex items-center gap-3">
                     <div className="w-5 h-5 rounded-full bg-brand-neon/20 border border-brand-neon/50 flex items-center justify-center shrink-0">
                       <Check className="w-3 h-3 text-brand-neon" />
@@ -223,8 +223,8 @@ export default function DigitalClient() {
               <h3 className="text-xl md:text-2xl font-extrabold text-white mb-1">Need More Hours?</h3>
               <p className="text-white/60 text-sm max-w-lg">Peek-A-Booth can add more hours and more fun for you! Contact us today!</p>
             </div>
-            <a href="tel:+923260760786" className="relative z-10 shrink-0 flex items-center gap-2 bg-brand-neon hover:bg-brand-glow text-white px-7 py-3.5 rounded-full font-bold text-sm transition-all shadow-[0_0_25px_rgba(247,54,168,0.4)] whitespace-nowrap">
-              <Phone className="w-4 h-4" /> +92 326 0760786
+            <a href="tel:+447700900077" className="relative z-10 shrink-0 flex items-center gap-2 bg-brand-neon hover:bg-brand-glow text-white px-7 py-3.5 rounded-full font-bold text-sm transition-all shadow-[0_0_25px_rgba(247,54,168,0.4)] whitespace-nowrap">
+              <Phone className="w-4 h-4" /> +44 7700 900077
             </a>
           </motion.div>
         </div>
@@ -238,23 +238,23 @@ export default function DigitalClient() {
               <p className="text-brand-neon text-xs font-bold tracking-[0.4em] uppercase mb-3">Availability</p>
               <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-4 leading-tight">Digital Photo Booth Rental Near Me</h2>
               <p className="text-white/60 text-sm leading-relaxed mb-8">
-                Need a digital photo booth in your city? We're available across all major cities in Pakistan including Karachi, Lahore, Islamabad, and Multan. Check availability for your event date today!
+                Need a digital photo booth in your city? We're available across all major cities in the UK including London, Birmingham, Manchester, and Leeds. Check availability for your event date today!
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/get-a-quote" className="inline-flex items-center justify-center gap-2 bg-brand-neon hover:bg-brand-glow text-white px-7 py-3.5 rounded-full font-bold text-sm transition-all shadow-[0_0_25px_rgba(247,54,168,0.4)] group">
                   Check Availability <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </Link>
-                <a href="tel:+923260760786" className="inline-flex items-center justify-center gap-2 border border-white/20 hover:border-brand-neon/50 text-white px-7 py-3.5 rounded-full font-bold text-sm transition-all hover:bg-brand-neon/10">
+                <a href="tel:+447700900077" className="inline-flex items-center justify-center gap-2 border border-white/20 hover:border-brand-neon/50 text-white px-7 py-3.5 rounded-full font-bold text-sm transition-all hover:bg-brand-neon/10">
                   <Phone className="w-4 h-4" /> Call to Reserve
                 </a>
               </div>
             </motion.div>
             <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.8, delay: 0.15 }} className="grid grid-cols-2 gap-4">
               {[
-                { val: "Karachi", label: "Available for all events", img: "/karachi_cityscape_photo_booth_1777593495920.png", href: "/photo-booth-rental-karachi" },
-                { val: "Lahore", label: "Pakistan's party capital", img: "/lahore_cityscape_photo_booth_1777593523477.png", href: "/lahore-photo-booth-rental" },
-                { val: "Islamabad", label: "Corporate & private events", img: "/islamabad_cityscape_photo_booth_1777593552039.png", href: "/islamabad-photo-booth-rental" },
-                { val: "Multan", label: "Now available!", img: "/multan_cityscape_photo_booth_1777593576583.png", href: "/photo-booth-rental-multan" }
+                { val: "London", label: "Available for all events", img: "/karachi_cityscape_photo_booth_1777593495920.png", href: "/photo-booth-rental-london" },
+                { val: "Birmingham", label: "Premium event experiences", img: "/lahore_cityscape_photo_booth_1777593523477.png", href: "/photo-booth-rental-birmingham" },
+                { val: "Manchester", label: "Corporate & private events", img: "/islamabad_cityscape_photo_booth_1777593552039.png", href: "/photo-booth-rental-manchester" },
+                { val: "Leeds", label: "Now available!", img: "/multan_cityscape_photo_booth_1777593576583.png", href: "/photo-booth-rental-leeds" }
               ].map(s => (
                 <Link key={s.val} href={s.href} className="relative h-28 rounded-2xl overflow-hidden border border-white/10 hover:border-brand-neon/30 transition-all group flex flex-col items-center justify-center text-center p-4">
                   <Image src={s.img} alt={s.val} fill className="object-cover opacity-20 group-hover:opacity-40 transition-opacity" />
@@ -342,4 +342,3 @@ export default function DigitalClient() {
     </div>
   );
 }
-

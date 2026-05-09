@@ -19,15 +19,15 @@ const stagger = {
 
 const features = [
   { icon: RotateCcw, label: "360° Slow-Motion Video", desc: "Cinematic rotating arm captures stunning slow-motion video from every angle." },
-  { icon: Share2, label: "Instant Social Sharing", desc: "Digital sharing via WhatsApp, Airdrop, and email so guests can post immediately." },
+  { icon: Share2, label: "Instant Social Sharing", desc: "Digital sharing via QR code, text, and email so guests can post immediately." },
   { icon: Music, label: "Custom Overlays & Music", desc: "Fully customized video overlays, logos, and licensed music to match your event theme." },
   { icon: Zap, label: "Professional Lighting", desc: "Studio-quality LED ring lights and fun, interactive props for the best results." },
 ];
 
 const pricing = [
-  { hours: "2 Hour", price: "45,000 PKR", features: ["360° Video Capture", "Slow-Motion Effect", "LED Platform Lighting", "Custom Music Overlay", "Instant Sharing", "On-Site Technician"] },
-  { hours: "3 Hour", price: "55,000 PKR", popular: true, features: ["360° Video Capture", "Slow-Motion Effect", "LED Platform Lighting", "Custom Music Overlay", "Instant Sharing", "On-Site Technician"] },
-  { hours: "4 Hour", price: "65,000 PKR", features: ["360° Video Capture", "Slow-Motion Effect", "LED Platform Lighting", "Custom Music Overlay", "Instant Sharing", "On-Site Technician"] },
+  { hours: "2 Hour", price: "£350", features: ["360° Video Capture", "Slow-Motion Effect", "LED Platform Lighting", "Custom Music Overlay", "Instant Sharing", "On-Site Technician"] },
+  { hours: "3 Hour", price: "£450", popular: true, features: ["360° Video Capture", "Slow-Motion Effect", "LED Platform Lighting", "Custom Music Overlay", "Instant Sharing", "On-Site Technician"] },
+  { hours: "4 Hour", price: "£550", features: ["360° Video Capture", "Slow-Motion Effect", "LED Platform Lighting", "Custom Music Overlay", "Instant Sharing", "On-Site Technician"] },
 ];
 
 function Scene1Hero() {
@@ -42,7 +42,7 @@ function Scene1Hero() {
       <div className="absolute inset-0 z-0">
         <Image
           src="/photo-booth-rental-360-cover.png"
-          alt="360 Photo Booth Rental Pakistan"
+          alt="360 Photo Booth Rental UK"
           fill
           priority
           sizes="100vw"
@@ -75,7 +75,7 @@ function Scene1Hero() {
             360 Photo Booth
           </span>{" "}
           <br className="hidden md:block" />
-          Rental in Pakistan
+          Rental in the UK
         </motion.h1>
 
         <motion.p
@@ -84,7 +84,7 @@ function Scene1Hero() {
           transition={{ duration: 1.2, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
           className="text-base md:text-xl text-foreground/80 mb-10 max-w-3xl mx-auto font-light leading-relaxed"
         >
-          Make your next event go viral! The 360 Photo Booth is the most exciting, shareable, and talked-about photo booth experience in Pakistan. A professional-grade rotating arm sweeps 360 degrees around your guests.
+          Make your next event go viral! The 360 Photo Booth is the most exciting, shareable, and talked-about photo booth experience in the UK. A professional-grade rotating arm sweeps 360 degrees around your guests.
         </motion.p>
 
         <motion.div
@@ -99,9 +99,9 @@ function Scene1Hero() {
               <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
             </button>
           </Link>
-          <a href="tel:+923260760786" className="w-full sm:w-auto">
+          <a href="tel:+447700900077" className="w-full sm:w-auto">
             <button className="w-full bg-transparent border border-white/20 text-white font-bold text-base px-8 py-3 md:px-10 md:py-4 rounded-full hover:bg-white/10 transition-all flex items-center justify-center">
-              <Phone className="w-5 h-5 mr-2" /> +92 326 0760786
+              <Phone className="w-5 h-5 mr-2" /> +44 7700 900077
             </button>
           </a>
         </motion.div>
@@ -186,7 +186,7 @@ function Scene2Story() {
               A professional-grade rotating arm sweeps 360 degrees around your guests, capturing ultra-smooth, slow-motion video. It's not just a photo booth; it's a red-carpet experience that makes everyone feel like a VIP.
             </p>
             <div className="grid grid-cols-2 gap-4">
-              {["Weddings & Mehndi", "Corporate Events", "Birthday Parties", "Brand Activations"].map((item) => (
+              {["Weddings & Receptions", "Corporate Events", "Birthday Parties", "Brand Activations"].map((item) => (
                 <div key={item} className="flex items-center gap-3">
                   <div className="w-1.5 h-1.5 rounded-full bg-brand-neon shrink-0" />
                   <span className="text-white/70 text-sm">{item}</span>
@@ -414,7 +414,7 @@ function Scene6CTA() {
               Book Your Booth <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Link>
             <a
-              href="tel:+923260760786"
+              href="tel:+447700900077"
               className="inline-flex items-center gap-3 border border-white/20 hover:border-brand-neon/50 text-white px-10 py-5 rounded-full font-bold text-base transition-all hover:bg-brand-neon/10"
             >
               <Phone className="w-5 h-5" /> Call Us Now
@@ -426,7 +426,6 @@ function Scene6CTA() {
   );
 }
 
-// ΓöÇΓöÇ VIDEO SHOWCASE ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
 const videos = [
   "/Open Air/photo-booth-video.mp4",
   "/Open Air/couple-digital.mp4",
@@ -480,7 +479,6 @@ function SceneVideos() {
   );
 }
 
-// ΓöÇΓöÇ ABOUT / DESCRIPTION ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
 function SceneAbout() {
   return (
     <section className="py-12 md:py-16 bg-black border-t border-white/5">
@@ -500,7 +498,7 @@ function SceneAbout() {
               </span>
             </h2>
             <p className="text-white/60 text-sm leading-relaxed mb-8">
-              Perfect for Social Media. In today's digital world, standard photos aren't enough. The 360 photo booth creates dynamic, engaging video content that is instantly ready for Instagram Reels and TikTok. It's an entertainment centrepiece that adds massive value to weddings, mehndi nights, corporate brand activations, and private parties.
+              Perfect for Social Media. In today's digital world, standard photos aren't enough. The 360 photo booth creates dynamic, engaging video content that is instantly ready for Instagram Reels and TikTok. It's an entertainment centrepiece that adds massive value to weddings, receptions, corporate brand activations, and private parties.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
@@ -510,10 +508,10 @@ function SceneAbout() {
                 Get A Quote <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </Link>
               <a
-                href="tel:+923260760786"
+                href="tel:+447700900077"
                 className="inline-flex items-center justify-center gap-2 border border-white/20 hover:border-brand-neon/40 text-white px-7 py-3.5 rounded-full font-bold text-sm transition-all hover:bg-brand-neon/5"
               >
-                <Phone className="w-4 h-4" /> +92 326 0760786
+                <Phone className="w-4 h-4" /> +44 7700 900077
               </a>
             </div>
           </motion.div>
@@ -526,10 +524,10 @@ function SceneAbout() {
             className="grid grid-cols-2 gap-4"
           >
             {[
-              { val: "Karachi", label: "Available for all events", img: "/karachi_cityscape_photo_booth_1777593495920.png", href: "/karachi-photo-booth-rental" },
-              { val: "Lahore", label: "Pakistan's party capital", img: "/lahore_cityscape_photo_booth_1777593523477.png", href: "/lahore-photo-booth-rental" },
-              { val: "Islamabad", label: "Corporate & private events", img: "/islamabad_cityscape_photo_booth_1777593552039.png", href: "/islamabad-photo-booth-rental" },
-              { val: "Multan", label: "Now available!", img: "/multan_cityscape_photo_booth_1777593576583.png", href: "/photo-booth-rental-multan" },
+              { val: "London", label: "Available for all events", img: "/karachi_cityscape_photo_booth_1777593495920.png", href: "/photo-booth-rental-london" },
+              { val: "Birmingham", label: "Premium event experiences", img: "/lahore_cityscape_photo_booth_1777593523477.png", href: "/photo-booth-rental-birmingham" },
+              { val: "Manchester", label: "Corporate & private events", img: "/islamabad_cityscape_photo_booth_1777593552039.png", href: "/photo-booth-rental-manchester" },
+              { val: "Leeds", label: "Now available!", img: "/multan_cityscape_photo_booth_1777593576583.png", href: "/photo-booth-rental-leeds" },
             ].map((s) => (
               <Link key={s.val} href={s.href} className="relative h-28 rounded-2xl overflow-hidden border border-white/10 hover:border-brand-neon/30 transition-all group flex flex-col items-center justify-center text-center p-4">
                 <Image src={s.img} alt={s.val} fill className="object-cover opacity-20 group-hover:opacity-40 transition-opacity" />
@@ -545,11 +543,10 @@ function SceneAbout() {
   );
 }
 
-// ΓöÇΓöÇ FAQ ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
 const faqs360 = [
   {
     q: "What is a 360 photo booth?",
-    a: "A 360 photo booth is a rotating camera setup that captures slow-motion video of guests from every angle, creating a cinematic 360-degree effect. The videos are instantly shared via WhatsApp, AirDrop, or email.",
+    a: "A 360 photo booth is a rotating camera setup that captures slow-motion video of guests from every angle, creating a cinematic 360-degree effect. The videos are instantly shared via QR code, text, or email.",
   },
   {
     q: "How many people can use the 360 booth at one time?",
@@ -564,7 +561,7 @@ const faqs360 = [
     a: "Yes, with appropriate weather conditions. Our team will advise on venue suitability during the booking process.",
   },
   {
-    q: "How much does a 360 photo booth rental cost in Pakistan?",
+    q: "How much does a 360 photo booth rental cost in the UK?",
     a: "Pricing varies by event duration, location, and customisation. Contact us for a free custom quote.",
   },
 ];
@@ -639,7 +636,6 @@ function SceneFAQ() {
   );
 }
 
-// ΓöÇΓöÇ ROOT EXPORT ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
 export default function ThreeSixtyClient() {
   return (
     <div className="bg-black text-white">
@@ -656,4 +652,3 @@ export default function ThreeSixtyClient() {
     </div>
   );
 }
-

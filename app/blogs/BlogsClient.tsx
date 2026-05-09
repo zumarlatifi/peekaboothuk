@@ -8,15 +8,15 @@ import { ArrowRight, Calendar, User, Tag, Sparkles } from "lucide-react";
 const blogPosts = [
   {
     id: 1,
-    title: "Top 5 Reasons to Add a 360 Photo Booth to Your Pakistani Wedding",
-    excerpt: "Discover why the 360 photo booth has become the most popular wedding addition in Pakistan. From baraat entries to mehndi night dances.",
+    title: "Top 5 Reasons to Add a 360 Photo Booth to Your UK Wedding",
+    excerpt: "Discover why the 360 photo booth has become the most popular wedding addition in the UK. From grand reception entries to high-energy dances.",
     category: "Weddings",
     image: "/booth-setup-3.jpg",
     date: "April 24, 2026"
   },
   {
     id: 2,
-    title: "How to Choose the Right Photo Booth for Your Event in Pakistan",
+    title: "How to Choose the Right Photo Booth for Your Event in the UK",
     excerpt: "Open Air vs 360 vs Vogue Magazine vs Digital - which photo booth is right for your event? This guide breaks down everything you need to consider.",
     category: "Guides",
     image: "/booth-setup-12.jpg",
@@ -24,15 +24,15 @@ const blogPosts = [
   },
   {
     id: 3,
-    title: "10 Creative Photo Booth Backdrop Ideas for Pakistani Weddings",
-    excerpt: "From floral walls and LED balloon arches to vintage fabric drapes - explore 10 stunning backdrop ideas that will make your booth pop.",
+    title: "10 Creative Photo Booth Backdrop Ideas for UK Weddings",
+    excerpt: "From flower walls and neon sign arches to sleek retro designs - explore 10 stunning backdrop ideas that will make your booth pop.",
     category: "Inspiration",
     image: "/booth-setup-6.jpg",
     date: "April 15, 2026"
   },
   {
     id: 4,
-    title: "Why Corporate Events in Pakistan Need a Branded Photo Booth",
+    title: "Why Corporate Events in the UK Need a Branded Photo Booth",
     excerpt: "Branded photo booths are more than just entertainment - they&apos;re powerful marketing tools. Discover how companies use them for engagement.",
     category: "Corporate",
     image: "/booth-setup-5.jpg",
@@ -40,7 +40,7 @@ const blogPosts = [
   },
   {
     id: 5,
-    title: "The Ultimate Birthday Party Photo Booth Guide for Pakistan",
+    title: "The Ultimate Birthday Party Photo Booth Guide for the UK",
     excerpt: "Everything you need to know about adding a photo booth to your birthday party - from themes to props and making the most of your rental.",
     category: "Birthdays",
     image: "/booth-setup-4.jpg",
@@ -52,7 +52,7 @@ const categories = [
   "Wedding Photo Booth Ideas",
   "Birthday Party Entertainment",
   "Corporate Event Photography",
-  "Photo Booth Trends in Pakistan",
+  "Photo Booth Trends in the UK",
   "How to Choose the Right Booth",
   "Event Planning Guides"
 ];
@@ -61,7 +61,7 @@ export default function BlogsClient() {
   return (
     <div className="bg-black text-white selection:bg-brand-neon/30">
       
-      {/* ΓöÇΓöÇ HERO ΓöÇΓöÇ */}
+      {/* ━━ HERO ━━ */}
       <section className="relative min-h-[60vh] flex items-center justify-center overflow-hidden pt-20">
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-gradient-to-b from-brand-neon/5 via-black/50 to-black" />
@@ -76,12 +76,12 @@ export default function BlogsClient() {
             The <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-brand-glow to-brand-neon">Peek-A-Booth Blog</span>
           </motion.h1>
           <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }} className="text-white/70 text-lg max-w-2xl mx-auto font-light leading-relaxed">
-            Your go-to resource for photo booth tips, event planning inspiration, and the latest trends in Pakistani events and celebrations.
+            Your go-to resource for photo booth tips, event planning inspiration, and the latest trends in UK events and celebrations.
           </motion.p>
         </div>
       </section>
 
-      {/* ΓöÇΓöÇ BLOG CONTENT ΓöÇΓöÇ */}
+      {/* ━━ BLOG CONTENT ━━ */}
       <section className="py-24 bg-black relative z-10">
         <div className="container mx-auto px-6 max-w-7xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-16">
@@ -106,7 +106,7 @@ export default function BlogsClient() {
                     <div className="p-8 flex flex-col flex-grow">
                       <div className="flex items-center gap-4 text-white/30 text-xs mb-4">
                         <span className="flex items-center gap-1"><Calendar className="w-3 h-3" /> {post.date}</span>
-                        <span className="flex items-center gap-1"><User className="w-3 h-3" /> Team PK</span>
+                        <span className="flex items-center gap-1"><User className="w-3 h-3" /> Team UK</span>
                       </div>
                       <h3 className="text-xl font-bold mb-4 group-hover:text-brand-neon transition-colors leading-tight">{post.title}</h3>
                       <p className="text-white/50 text-sm mb-8 leading-relaxed line-clamp-3">{post.excerpt}</p>
@@ -141,7 +141,7 @@ export default function BlogsClient() {
               <div className="bg-gradient-to-br from-brand-neon/20 to-[#050505] border border-brand-neon/30 rounded-[2.5rem] p-10 text-center relative overflow-hidden">
                 <div className="relative z-10">
                   <h3 className="text-2xl font-bold mb-4 uppercase tracking-tight">Ready to Party?</h3>
-                  <p className="text-white/70 text-sm mb-8 leading-relaxed">Book Pakistan&apos;s best photo booth experience today!</p>
+                  <p className="text-white/70 text-sm mb-8 leading-relaxed">Book the UK&apos;s best photo booth experience today!</p>
                   <Link href="/get-a-quote" className="inline-flex items-center gap-2 bg-brand-neon hover:bg-white text-white hover:text-brand-neon px-8 py-4 rounded-full font-bold text-xs transition-all shadow-[0_0_20px_rgba(247,54,168,0.4)] uppercase tracking-widest">
                     Get a Quote
                   </Link>
@@ -153,7 +153,7 @@ export default function BlogsClient() {
         </div>
       </section>
 
-      {/* ΓöÇΓöÇ FOOTER CTA ΓöÇΓöÇ */}
+      {/* ━━ FOOTER CTA ━━ */}
       <section className="py-24 bg-black border-t border-white/5 text-center">
         <div className="container mx-auto px-6 max-w-4xl">
           <h2 className="text-3xl md:text-5xl font-extrabold uppercase tracking-tight mb-8">Inspired by <span className="text-brand-neon">what you&apos;ve read?</span></h2>

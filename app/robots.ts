@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next';
 
-const DOMAIN = 'https://peekaboothpk.com';
+const DOMAIN = 'https://peekaboothuk.com';
 
 export default function robots(): MetadataRoute.Robots {
   return {

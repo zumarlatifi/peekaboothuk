@@ -8,21 +8,21 @@ import Image from "next/image";
 const initialTestimonials = [
   {
     id: 1,
-    name: "Fatima R., Karachi",
+    name: "Fiona R., London",
     avatar: "https://i.pravatar.cc/150?u=fatima",
-    text: "We had Peek-A-Booth's 360 booth at our baraat night and it was the highlight of the evening. Every guest was lining up for their turn. Absolutely professional team!",
+    text: "We had Peek-A-Booth's 360 booth at our wedding reception and it was the highlight of the evening. Every guest was lining up for their turn. Absolutely professional team!",
   },
   {
     id: 2,
-    name: "Ahmed Z., Marketing Manager, Lahore",
+    name: "Albert Z., Marketing Director, Birmingham",
     avatar: "https://i.pravatar.cc/150?u=ahmed",
-    text: "We used Peek-A-Booth PK for our annual brand launch and the branded photo booth was incredible. Guests were sharing photos all night. Highly recommend!",
+    text: "We used Peek-A-Booth UK for our annual brand launch and the branded photo booth was incredible. Guests were sharing photos all night. Highly recommend!",
   },
   {
     id: 3,
-    name: "Sara M., Islamabad",
+    name: "Sarah M., Manchester",
     avatar: "https://i.pravatar.cc/150?u=sara",
-    text: "The Vogue Magazine booth at my daughter's birthday was a dream. Every child wanted to be on the cover! The team was so patient and professional.",
+    text: "The Vogue Magazine booth at my daughter's birthday was a dream. Every guest wanted to be on the cover! The team was so patient and professional.",
   },
 ];
 
@@ -62,7 +62,7 @@ export default function Testimonials({ testimonialsData = initialTestimonials }:
         <div className="flex flex-col items-center justify-center text-center mb-16">
           <span className="text-brand-neon font-bold tracking-wide mb-4 text-sm md:text-base">What Our Clients Are Saying</span>
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6 tracking-tight">
-            Rated 5 Stars by <br /><span className="text-foreground/50">hundreds of happy clients across Pakistan.</span>
+            Rated 5 Stars by <br /><span className="text-foreground/50">hundreds of happy clients across the UK.</span>
           </h2>
         </div>
 

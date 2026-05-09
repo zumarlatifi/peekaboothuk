@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import ContactClient from "./ContactClient";
 
 export const metadata: Metadata = {
-  title: "Contact Peek-A-Booth PK | Photo Booth Rentals Pakistan",
-  description: "Contact Peek-A-Booth PK for photo booth rentals in Pakistan. Call +92 326 0760786 or email us. Serving Karachi, Lahore, Islamabad & Multan.",
+  title: "Contact Peek-A-Booth UK | Photo Booth Rentals United Kingdom",
+  description: "Contact Peek-A-Booth UK for photo booth rentals in the UK. Call +44 7700 900077 or email us. Serving London, Birmingham, Manchester & Leeds.",
   alternates: {
-    canonical: "https://peekaboothpk.com/contact-us",
+    canonical: "https://peekaboothuk.com/contact-us",
   }
 };
 

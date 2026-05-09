@@ -3,10 +3,10 @@ import QuoteClient from "./QuoteClient";
 import { Suspense } from "react";
 
 export const metadata: Metadata = {
-  title: "Get a Free Photo Booth Quote in Pakistan | Peek-A-Booth PK",
-  description: "Get a free photo booth rental quote in Pakistan. Share your event details and receive a custom package within 24 hours. Available in all major cities.",
+  title: "Get a Free Photo Booth Quote in the UK | Peek-A-Booth UK",
+  description: "Get a free photo booth rental quote in the UK. Share your event details and receive a custom package within 24 hours. Available in all major cities.",
   alternates: {
-    canonical: "https://peekaboothpk.com/get-a-quote",
+    canonical: "https://peekaboothuk.com/get-a-quote",
   }
 };
 

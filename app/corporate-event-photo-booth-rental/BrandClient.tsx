@@ -45,7 +45,7 @@ const collectionOptions = [
     desc: "Guests pose inside a life-sized magazine cover for high-impact branded event photos that create buzz, fun, and lasting memories at corporate events.",
     image: "/Magazine Box/vogue-magazine-photo-booth.jpg",
     icon: Star,
-    link: "/vogue-magazine-photo-booth-box"
+    link: "/vogue-magazine-photo-booth-rental"
   }
 ];
 
@@ -61,26 +61,26 @@ const customTestimonials: TestimonialItem[] = [
     id: 1,
     name: "Marketing Team",
     avatar: "https://i.pravatar.cc/150?u=marketing",
-    text: "Peek-A-Booth PK's branded 360 booth was the centrepiece of our product launch. Every guest was sharing branded content and our social media impressions went through the roof. Exceptional service!"
+    text: "Peek-A-Booth UK's branded 360 booth was the centrepiece of our product launch. Every guest was sharing branded content and our social media impressions went through the roof. Exceptional service!"
   },
   {
     id: 2,
     name: "Corporate Events Manager",
     avatar: "https://i.pravatar.cc/150?u=manager",
-    text: "The open air photo booth at our annual client dinner in Islamabad was beautifully branded and perfectly managed. Our clients loved it and it really elevated the event experience."
+    text: "The open air photo booth at our annual client dinner in London was beautifully branded and perfectly managed. Our clients loved it and it really elevated the event experience."
   },
   {
     id: 3,
-    name: "Zainab S., HR Lead, Lahore",
+    name: "Eleanor S., HR Lead, Birmingham",
     avatar: "https://i.pravatar.cc/150?u=hr",
-    text: "We hired Peek-A-Booth for our annual employee gala in Lahore. The digital booth with custom GIFs was a massive hit. The team was extremely professional and handled the large crowd with ease. Highly recommended!"
+    text: "We hired Peek-A-Booth for our annual employee gala in Birmingham. The digital booth with custom GIFs was a massive hit. The team was extremely professional and handled the large crowd with ease. Highly recommended!"
   }
 ];
 
 const faqs = [
   { q: "Can the corporate photo booth be fully branded with our company logo?", a: "Yes! Full custom branding is included with every corporate package - logos, brand colours, event messaging, and custom print templates." },
   { q: "What type of photo booth is best for corporate events?", a: "It depends on the event type. The 360 booth is perfect for high-energy product launches. The open air booth is ideal for formal dinners. The digital booth works well for conferences." },
-  { q: "Do you provide corporate photo booths across Pakistan?", a: "Yes - we serve corporate clients in Karachi, Lahore, Islamabad, and Multan. We also travel for special events in other cities." },
+  { q: "Do you provide corporate photo booths across the UK?", a: "Yes - we serve corporate clients in London, Birmingham, Manchester, and Leeds. We also travel for special events in other areas." },
   { q: "How do we book a corporate photo booth?", a: "Simply fill out our corporate quote form or contact us directly via phone or WhatsApp. We'll send a custom proposal tailored to your branding requirements." }
 ];
 
@@ -141,7 +141,7 @@ export default function CorporateClient() {
             transition={{ duration: 1.2, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
             className="text-base md:text-xl text-foreground/80 mb-10 max-w-3xl mx-auto font-light leading-relaxed"
           >
-            In today&apos;s competitive business landscape, brand experiences matter more than ever. Peek-A-Booth PK&apos;s corporate event photo booth rental service delivers premium, branded experiences.
+            In today&apos;s competitive business landscape, brand experiences matter more than ever. Peek-A-Booth UK&apos;s corporate event photo booth rental service delivers premium, branded experiences.
           </motion.p>
 
           <motion.div
@@ -183,7 +183,7 @@ export default function CorporateClient() {
               </h2>
               <div className="w-20 h-1 bg-brand-neon rounded-full mb-8" />
               <p className="text-white/70 text-base md:text-lg leading-relaxed mb-6">
-                From product launches and brand activations to annual dinners and client entertainment - our corporate photo booth rental in Pakistan is the most powerful experiential marketing tool available for businesses.
+                From product launches and brand activations to annual dinners and client entertainment - our corporate photo booth rental in the UK is the most powerful experiential marketing tool available for businesses.
               </p>
             </motion.div>
             
@@ -332,10 +332,10 @@ export default function CorporateClient() {
           
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              { city: "Karachi", label: "Pakistan's business capital", img: "/karachi_cityscape_photo_booth_1777593495920.png", href: "/karachi-photo-booth-rental" },
-              { city: "Lahore", label: "Punjab's commercial hub", img: "/lahore_cityscape_photo_booth_1777593523477.png", href: "/lahore-photo-booth-rental" },
-              { city: "Islamabad", label: "Government & corporate events", img: "/islamabad_cityscape_photo_booth_1777593552039.png", href: "/islamabad-photo-booth-rental" },
-              { city: "Multan", label: "Available for all clients", img: "/multan_cityscape_photo_booth_1777593576583.png", href: "/photo-booth-rental-multan" }
+              { city: "London", label: "UK's business capital", img: "/karachi_cityscape_photo_booth_1777593495920.png", href: "/photo-booth-rental-london" },
+              { city: "Birmingham", label: "Premium event experiences", img: "/lahore_cityscape_photo_booth_1777593523477.png", href: "/photo-booth-rental-birmingham" },
+              { city: "Manchester", label: "Government & corporate events", img: "/islamabad_cityscape_photo_booth_1777593552039.png", href: "/photo-booth-rental-manchester" },
+              { city: "Leeds", label: "Available for all clients", img: "/multan_cityscape_photo_booth_1777593576583.png", href: "/photo-booth-rental-leeds" }
             ].map((study, i) => (
               <Link key={i} href={study.href} className="group relative border border-white/10 hover:border-brand-neon/40 rounded-[2rem] overflow-hidden flex flex-col items-center justify-center text-center h-48 transition-all shadow-[0_0_0_rgba(247,54,168,0)] hover:shadow-[0_0_30px_rgba(247,54,168,0.15)] cursor-pointer bg-[#0a0a0a]">
                 <Image src={study.img} alt={study.city} fill className="object-cover opacity-20 group-hover:opacity-40 transition-opacity" />
@@ -390,4 +390,3 @@ export default function CorporateClient() {
     </div>
   );
 }
-

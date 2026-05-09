@@ -192,9 +192,9 @@ export default function BookingFormClient({ initialServices }: BookingFormClient
                 <div className="relative mt-1">
                   <Phone className="absolute left-3 top-2.5 h-4 w-4 text-slate-400" />
                   <input
-                    type="tel"
+                    type="text"
                     required
-                    placeholder="+92 300 1234567"
+                    placeholder="+44 7700 900077"
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     className="w-full rounded-lg border border-slate-200 bg-white py-2 pl-10 pr-4 text-sm text-slate-900 focus:border-violet-500 focus:outline-none"
@@ -275,7 +275,7 @@ export default function BookingFormClient({ initialServices }: BookingFormClient
                   <input
                     type="text"
                     required
-                    placeholder="Block 6, PECHS, Karachi, Pakistan"
+                    placeholder="Flat 12, Baker Street, London, NW1 6XE"
                     value={venue}
                     onChange={(e) => setVenue(e.target.value)}
                     className="w-full rounded-lg border border-slate-200 bg-white py-2 pl-10 pr-4 text-sm text-slate-900 focus:border-violet-500 focus:outline-none"

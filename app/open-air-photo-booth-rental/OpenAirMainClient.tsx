@@ -11,7 +11,7 @@ import { useRef } from "react";
 const pricingPlans = [
   {
     hours: "2 Hour",
-    price: "Rs. 35,000",
+    price: "£350",
     features: [
       "Unlimited Pictures",
       "Instant 2x6 Prints",
@@ -24,7 +24,7 @@ const pricingPlans = [
   },
   {
     hours: "3 Hour",
-    price: "Rs. 45,000",
+    price: "£450",
     popular: true,
     features: [
       "Unlimited Pictures",
@@ -38,7 +38,7 @@ const pricingPlans = [
   },
   {
     hours: "4 Hour",
-    price: "Rs. 55,000",
+    price: "£550",
     features: [
       "Unlimited Pictures",
       "Instant 2x6 Prints",
@@ -101,7 +101,7 @@ export default function OpenAirMainClient() {
             className="text-4xl md:text-5xl lg:text-7xl font-extrabold tracking-tight mb-6 leading-[1.1]"
           >
             Open Air Photo Booth <br className="hidden md:block" />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-brand-glow to-brand-neon">Rental in Pakistan</span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-brand-glow to-brand-neon">Rental in the UK</span>
           </motion.h1>
 
           <motion.p
@@ -110,7 +110,7 @@ export default function OpenAirMainClient() {
             transition={{ duration: 1.2, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
             className="text-base md:text-xl text-foreground/80 mb-10 max-w-3xl mx-auto font-light leading-relaxed"
           >
-            Looking for a spacious, fun, and stylish photo booth for your next event? Our Open Air Photo Booth Rental is Pakistan&apos;s most popular choice for weddings, corporate events, and family gatherings.
+            Looking for a spacious, fun, and stylish photo booth for your next event? Our Open Air Photo Booth Rental is the UK&apos;s most popular choice for weddings, corporate events, and parties.
           </motion.p>
 
           <motion.div
@@ -125,9 +125,9 @@ export default function OpenAirMainClient() {
                 <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </button>
             </Link>
-            <a href="tel:+923260760786" className="w-full sm:w-auto">
+            <a href="tel:+447700900077" className="w-full sm:w-auto">
               <button className="w-full bg-transparent border border-white/20 text-white font-bold text-base px-8 py-3 md:px-10 md:py-4 rounded-full hover:bg-white/10 transition-all flex items-center justify-center">
-                <Phone className="w-5 h-5 mr-2" /> +92 326 0760786
+                <Phone className="w-5 h-5 mr-2" /> +44 7700 900077
               </button>
             </a>
           </motion.div>
@@ -165,7 +165,7 @@ export default function OpenAirMainClient() {
                 What is an Open Air Photo Booth?
               </h2>
               <p className="text-white/60 text-sm leading-relaxed mb-8">
-                An Open Air Photo Booth is a freestanding photo station — without an enclosed cabinet — that uses a professional-grade camera, studio lighting, and a custom backdrop to capture stunning photos of your guests. Unlike traditional enclosed booths, the open air design is spacious enough for large groups and feels more like a professional photoshoot. Our open air photo booth rental in Pakistan comes fully equipped with everything your event needs: custom backdrops, fun props, branded print templates, and a professional attendant.
+                An Open Air Photo Booth is a freestanding photo station — without an enclosed cabinet — that uses a professional-grade camera, studio lighting, and a custom backdrop to capture stunning photos of your guests. Unlike traditional enclosed booths, the open air design is spacious enough for large groups and feels more like a professional photoshoot. Our open air photo booth rental in the UK comes fully equipped with everything your event needs: custom backdrops, fun props, branded print templates, and a professional attendant.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {["Instant Photo Prints", "Customizable Backdrops", "Fun Party Props", "Friendly Attendant", "Unlimited Sessions", "Digital Gallery"].map((f) => (
@@ -189,7 +189,7 @@ export default function OpenAirMainClient() {
             <p className="text-brand-neon text-xs font-bold tracking-[0.3em] uppercase mb-3">All Inclusive Packages</p>
             <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-3">Open Air Photo Booth Rental Pricing</h2>
             <p className="text-white/50 text-sm max-w-2xl mx-auto leading-relaxed">
-              Peek-A-Booth's open air photo booths come packed with features like instant printing, customizable templates, professional lighting, and fun props. Choose the package that fits your event.
+              Peek-A-Booth&apos;s open air photo booths come packed with features like instant printing, customizable templates, professional lighting, and fun props. Choose the package that fits your event.
             </p>
           </div>
 
@@ -251,10 +251,10 @@ export default function OpenAirMainClient() {
               </p>
             </div>
             <a
-              href="tel:+923260760786"
+              href="tel:+447700900077"
               className="relative z-10 shrink-0 flex items-center gap-3 bg-brand-neon hover:bg-brand-glow text-white px-8 py-4 rounded-full font-bold text-sm transition-all shadow-[0_0_30px_rgba(247,54,168,0.4)] whitespace-nowrap"
             >
-              <Phone className="w-4 h-4" /> +92 326 0760786
+              <Phone className="w-4 h-4" /> +44 7700 900077
             </a>
           </div>
         </div>
@@ -268,7 +268,7 @@ export default function OpenAirMainClient() {
               <p className="text-brand-neon text-xs font-bold tracking-[0.3em] uppercase mb-3">Book Your Event</p>
               <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-4 leading-tight">Reserve Your Date</h2>
               <p className="text-white/60 text-sm leading-relaxed mb-8">
-                Choose Peek-A-Booth for open air photo booth rentals, exceptional service, and nationwide coverage in Karachi, Lahore, Islamabad, and Multan. With customizable backdrops, unlimited prints, and fun props, our booths create unforgettable memories for any event!
+                Choose Peek-A-Booth for open air photo booth rentals, exceptional service, and nationwide coverage in London, Birmingham, Manchester, and Leeds. With customizable backdrops, unlimited prints, and fun props, our booths create unforgettable memories for any event!
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link
@@ -278,7 +278,7 @@ export default function OpenAirMainClient() {
                   Check Availability <Calendar className="w-4 h-4 group-hover:scale-110 transition-transform" />
                 </Link>
                 <a
-                  href="tel:+923260760786"
+                  href="tel:+447700900077"
                   className="inline-flex items-center justify-center gap-2 border border-white/20 hover:border-brand-neon/50 text-white px-8 py-4 rounded-full font-bold text-sm transition-all hover:bg-brand-neon/10"
                 >
                   <Phone className="w-4 h-4" /> Call to Reserve
@@ -288,10 +288,10 @@ export default function OpenAirMainClient() {
             {/* Stats grid */}
             <div className="grid grid-cols-2 gap-4">
               {[
-                { val: "Karachi", label: "Available for all events", img: "/karachi_cityscape_photo_booth_1777593495920.png", href: "/photo-booth-rental-karachi" },
-                { val: "Lahore", label: "Pakistan's party capital", img: "/lahore_cityscape_photo_booth_1777593523477.png", href: "/lahore-photo-booth-rental" },
-                { val: "Islamabad", label: "Corporate & private events", img: "/islamabad_cityscape_photo_booth_1777593552039.png", href: "/islamabad-photo-booth-rental" },
-                { val: "Multan", label: "Now available!", img: "/multan_cityscape_photo_booth_1777593576583.png", href: "/photo-booth-rental-multan" },
+                { val: "London", label: "Available for all events", img: "/karachi_cityscape_photo_booth_1777593495920.png", href: "/photo-booth-rental-london" },
+                { val: "Birmingham", label: "Premium event experiences", img: "/lahore_cityscape_photo_booth_1777593523477.png", href: "/photo-booth-rental-birmingham" },
+                { val: "Manchester", label: "Corporate & private events", img: "/islamabad_cityscape_photo_booth_1777593552039.png", href: "/photo-booth-rental-manchester" },
+                { val: "Leeds", label: "Now available!", img: "/multan_cityscape_photo_booth_1777593576583.png", href: "/photo-booth-rental-leeds" },
               ].map((stat) => (
                 <Link key={stat.label} href={stat.href} className="relative h-32 rounded-2xl overflow-hidden border border-white/10 hover:border-brand-neon/30 transition-all group flex flex-col items-center justify-center text-center p-4">
                   <Image src={stat.img} alt={stat.val} fill className="object-cover opacity-20 group-hover:opacity-40 transition-opacity" />

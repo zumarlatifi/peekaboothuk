@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import StudioClient from "./StudioClient";
 
 export const metadata: Metadata = {
-  title: "AI Photo Booth Studio | Smart Package Generator Pakistan",
-  description: "Use Peek-A-Booth PK's AI Studio to design your perfect photo booth package. Generate custom setups, moodboards & 3D previews for your event in Pakistan.",
+  title: "AI Photo Booth Studio | Smart Package Generator UK",
+  description: "Use Peek-A-Booth UK's AI Studio to design your perfect photo booth package. Generate custom setups, moodboards & 3D previews for your event in the UK.",
   alternates: {
-    canonical: "https://peekaboothpk.com/ai-studio",
+    canonical: "https://peekaboothuk.com/ai-studio",
   }
 };
 

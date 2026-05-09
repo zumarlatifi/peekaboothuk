@@ -103,7 +103,7 @@ export default function ThankYouClient() {
             For urgent enquiries or same-day responses, message us directly on WhatsApp. Our team is available 7 days a week to assist you.
           </p>
           <a 
-            href="https://wa.me/923260760786"
+            href="https://wa.me/447700900077"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 bg-brand-neon hover:bg-brand-glow text-white px-10 py-5 rounded-full font-extrabold text-lg transition-all shadow-[0_0_50px_rgba(247,54,168,0.5)] hover:shadow-[0_0_80px_rgba(247,54,168,0.8)] group"
@@ -135,10 +135,10 @@ export default function ThankYouClient() {
 
         {/* Socials */}
         <div className="mt-20 flex justify-center gap-6">
-          <a href="https://instagram.com/peekaboothpk" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-brand-neon transition-colors">
+          <a href="https://instagram.com/peekaboothuk" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-brand-neon transition-colors">
             <Instagram className="w-6 h-6" />
           </a>
-          <a href="https://facebook.com/peekaboothpk" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-brand-neon transition-colors">
+          <a href="https://facebook.com/peekaboothuk" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-brand-neon transition-colors">
             <Facebook className="w-6 h-6" />
           </a>
           <a href="#" className="text-white/40 hover:text-brand-neon transition-colors">

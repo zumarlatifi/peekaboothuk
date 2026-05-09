@@ -3,10 +3,10 @@ import OpenAirMainClient from "./OpenAirMainClient";
 import { FAQSchema, BreadcrumbSchema } from "@/components/seo/Schema";
 
 export const metadata: Metadata = {
-  title: "Open Air Photo Booth Rental in Pakistan | Peek-A-Booth PK",
-  description: "Rent an open air photo booth rental in Pakistan. Custom backdrops, instant prints & WhatsApp sharing. Available across all major cities. Book now!",
+  title: "Open Air Photo Booth Rental in the UK | Peek-A-Booth UK",
+  description: "Rent an open air photo booth rental in the UK. Custom backdrops, instant prints & digital sharing. Available across all major cities. Book now!",
   alternates: {
-    canonical: "https://peekaboothpk.com/open-air-photo-booth-rental",
+    canonical: "https://peekaboothuk.com/open-air-photo-booth-rental",
   }
 };
 
@@ -17,9 +17,9 @@ const faqs = [
 ];
 
 const breadcrumbs = [
-  { name: "Home", item: "https://peekaboothpk.com" },
-  { name: "Photo Booth Rentals", item: "https://peekaboothpk.com/events" },
-  { name: "Open Air Photo Booth", item: "https://peekaboothpk.com/open-air-photo-booth-rental" }
+  { name: "Home", item: "https://peekaboothuk.com" },
+  { name: "Photo Booth Rentals", item: "https://peekaboothuk.com/events" },
+  { name: "Open Air Photo Booth", item: "https://peekaboothuk.com/open-air-photo-booth-rental" }
 ];
 
 export default function OpenAirPage() {

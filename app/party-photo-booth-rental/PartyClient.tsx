@@ -8,7 +8,7 @@ import Contact from "@/components/sections/Contact";
 import Testimonials, { TestimonialItem } from "@/components/sections/Testimonials";
 import { ArrowRight, Play, Check, ShieldCheck, Star, Sparkles, Truck, Image as ImageIcon, Video, MonitorSmartphone, Camera, Plus, Minus } from "lucide-react";
 
-/* ΓöÇΓöÇΓöÇ DATA ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ */
+/* DATA */
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -74,17 +74,15 @@ const customTestimonials: TestimonialItem[] = [
     id: 1,
     name: "Farrukh K.",
     avatar: "https://i.pravatar.cc/150?u=farrukh",
-    text: "Absolute party essential! We hired the photo booth for our Eid party and it was the best decision. Everyone was using it all night - kids, adults, everyone! The Peek-A-Booth team was super professional."
+    text: "Absolute party essential! We hired the photo booth for our private party and it was the best decision. Everyone was using it all night - kids, adults, everyone! The Peek-A-Booth team was super professional."
   }
 ];
 
 const faqs = [
-  { q: "Which photo booth is best for a birthday party?", a: "It depends on the type of party! For high-energy milestone birthdays, the 360 booth is unbeatable. For large family gatherings, the open air booth is ideal. For glamorous ladies' events, the Vogue Magazine booth is perfect." },
+  { q: "Which photo booth is best for a birthday party?", a: "It depends on the type of party! For high-energy milestone birthdays, the 360 booth is unbeatable. For large family gatherings, the open air booth is ideal. For glamorous milestone events, the Vogue Magazine booth is perfect." },
   { q: "Can the birthday photo booth be customised with a specific theme?", a: "Absolutely! We customise every photo booth with the birthday person's name, age, theme colours, and preferred aesthetic - from elegant black-and-white to vibrant and colourful." },
   { q: "Is your photo booth suitable for children's birthday parties?", a: "Yes! We have child-friendly setups with fun themes, appropriate props, and safe equipment. Our attendant ensures a smooth, safe experience for all young guests." }
 ];
-
-/* ΓöÇΓöÇΓöÇ MAIN COMPONENT ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ */
 
 export default function PartyClient() {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
@@ -121,7 +119,7 @@ export default function PartyClient() {
             className="text-4xl md:text-5xl lg:text-7xl font-extrabold tracking-tight mb-6 leading-[1.1]"
           >
             Party Photo Booth <br className="hidden md:block" />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-brand-glow to-brand-neon">Rental in Pakistan</span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-brand-glow to-brand-neon">Rental in the UK</span>
           </motion.h1>
 
           <motion.p
@@ -130,7 +128,7 @@ export default function PartyClient() {
             transition={{ duration: 1.2, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
             className="text-base md:text-xl text-foreground/80 mb-10 max-w-3xl mx-auto font-light leading-relaxed"
           >
-            Looking to make your next party truly memorable? Peek-A-Booth PK&apos;s party photo booth rental service brings instant entertainment.
+            Looking to make your next party truly memorable? Peek-A-Booth UK&apos;s party photo booth rental service brings instant entertainment.
           </motion.p>
 
           <motion.div
@@ -177,7 +175,7 @@ export default function PartyClient() {
               </h2>
               <div className="w-20 h-1 bg-brand-neon rounded-full mb-8" />
               <p className="text-white/70 text-base md:text-lg leading-relaxed mb-6">
-                From Eid celebrations and farewell parties to baby showers and university events - we're the party photo booth that keeps guests entertained all night long. Compact, portable, and perfect for any venue.
+                From milestone birthdays and seasonal celebrations to baby showers and graduation events - we&apos;re the party photo booth that keeps guests entertained all night long. Compact, portable, and perfect for any venue.
               </p>
             </motion.div>
             
@@ -316,10 +314,10 @@ export default function PartyClient() {
           
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              { city: "Karachi", label: "Available for all events", img: "/karachi_cityscape_photo_booth_1777593495920.png", href: "/karachi-photo-booth-rental" },
-              { city: "Lahore", label: "Pakistan's party capital", img: "/lahore_cityscape_photo_booth_1777593523477.png", href: "/lahore-photo-booth-rental" },
-              { city: "Islamabad", label: "Corporate & private events", img: "/islamabad_cityscape_photo_booth_1777593552039.png", href: "/islamabad-photo-booth-rental" },
-              { city: "Multan", label: "Now available!", img: "/multan_cityscape_photo_booth_1777593576583.png", href: "/photo-booth-rental-multan" }
+              { city: "London", label: "Available for all events", img: "/karachi_cityscape_photo_booth_1777593495920.png", href: "/photo-booth-rental-london" },
+              { city: "Birmingham", label: "Premium event experiences", img: "/lahore_cityscape_photo_booth_1777593523477.png", href: "/photo-booth-rental-birmingham" },
+              { city: "Manchester", label: "Corporate & private events", img: "/islamabad_cityscape_photo_booth_1777593552039.png", href: "/photo-booth-rental-manchester" },
+              { city: "Leeds", label: "Now available!", img: "/multan_cityscape_photo_booth_1777593576583.png", href: "/photo-booth-rental-leeds" }
             ].map((study, i) => (
               <Link key={i} href={study.href} className="group relative border border-white/10 hover:border-brand-neon/40 rounded-[2rem] overflow-hidden flex flex-col items-center justify-center text-center h-48 transition-all shadow-[0_0_0_rgba(247,54,168,0)] hover:shadow-[0_0_30px_rgba(247,54,168,0.15)] cursor-pointer bg-[#0a0a0a]">
                 <Image src={study.img} alt={study.city} fill className="object-cover opacity-20 group-hover:opacity-40 transition-opacity" />
@@ -371,4 +369,3 @@ export default function PartyClient() {
     </div>
   );
 }
-

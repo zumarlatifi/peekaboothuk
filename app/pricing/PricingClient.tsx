@@ -37,30 +37,30 @@ const addonCategories: AddonCategory[] = [
     icon: <Star className="w-5 h-5" />,
     featured: true,
     items: [
-      { id: "redcarpet", name: "Red Carpet & Ropes", price: "10,000", image: "/addon-red-carpet.png", desc: "Hollywood style entrance with golden stanchions." },
-      { id: "balloons", name: "Balloon Garland", price: "20,000", image: "/addon-balloons.png", desc: "Custom organic balloon decor to match your theme." },
-      { id: "flowers", name: "Flower Frame", price: "20,000", image: "/addon-flowers.png", desc: "Lush, high-end floral backdrop for romantic shots." },
-      { id: "ledbox", name: "LED Inflatable Box", price: "15,000", image: "/addon-led-box.png", desc: "Futuristic glowing enclosure with neon effects." },
+      { id: "redcarpet", name: "Red Carpet & Ropes", price: "50", image: "/addon-red-carpet.png", desc: "VIP style entrance with chrome stanchions and velvet ropes." },
+      { id: "balloons", name: "Balloon Garland", price: "120", image: "/addon-balloons.png", desc: "Custom organic balloon decor to match your theme." },
+      { id: "flowers", name: "Flower Frame", price: "150", image: "/addon-flowers.png", desc: "Lush, high-end floral backdrop for romantic shots." },
+      { id: "ledbox", name: "LED Inflatable Box", price: "100", image: "/addon-led-box.png", desc: "Futuristic glowing enclosure with neon effects." },
     ]
   },
   {
     title: "Decor & Tech",
     icon: <Sparkles className="w-5 h-5" />,
     items: [
-      { id: "grasswall", name: "Grass Wall Backdrop", price: "20,000", icon: <Layers className="w-5 h-5" /> },
-      { id: "rgb", name: "LED RGB Lighting", price: "15,000", icon: <Zap className="w-5 h-5" /> },
-      { id: "ledoval", name: "LED Inflatable Oval", price: "15,000", icon: <Maximize className="w-5 h-5" /> },
-      { id: "premiumbackdrop", name: "Premium Backdrop", price: "13,000", icon: <ImageIcon className="w-5 h-5" /> },
+      { id: "grasswall", name: "Grass Wall Backdrop", price: "100", icon: <Layers className="w-5 h-5" /> },
+      { id: "rgb", name: "LED RGB Lighting", price: "60", icon: <Zap className="w-5 h-5" /> },
+      { id: "ledoval", name: "LED Inflatable Oval", price: "80", icon: <Maximize className="w-5 h-5" /> },
+      { id: "premiumbackdrop", name: "Premium Backdrop", price: "70", icon: <ImageIcon className="w-5 h-5" /> },
     ]
   },
   {
     title: "Digital & Services",
     icon: <Camera className="w-5 h-5" />,
     items: [
-      { id: "videobook", name: "Video Scrap Book", price: "25,000", icon: <Film className="w-5 h-5" /> },
-      { id: "printing", name: "Unlimited Printing", price: "30,000", icon: <Printer className="w-5 h-5" /> },
-      { id: "digital", name: "Digital Sharing", price: "20,000", icon: <Share2 className="w-5 h-5" /> },
-      { id: "guestbook", name: "Scrapbook Service", price: "10,000", icon: <Gift className="w-5 h-5" /> },
+      { id: "videobook", name: "Video Scrap Book", price: "120", icon: <Film className="w-5 h-5" /> },
+      { id: "printing", name: "Unlimited Printing", price: "150", icon: <Printer className="w-5 h-5" /> },
+      { id: "digital", name: "Digital Sharing", price: "80", icon: <Share2 className="w-5 h-5" /> },
+      { id: "guestbook", name: "Scrapbook Service", price: "50", icon: <Gift className="w-5 h-5" /> },
     ]
   }
 ];
@@ -69,8 +69,8 @@ const packages = [
   {
     name: "Digital Photo Booth",
     desc: "Instant GIFs, boomerangs & digital delivery.",
-    rates: { "2h": "25,000", "3h": "35,000", "4h": "40,000" },
-    extraHour: "5,000",
+    rates: { "2h": "250", "3h": "350", "4h": "400" },
+    extraHour: "50",
     features: [
       "Unlimited digital pictures",
       "Personalized Template",
@@ -86,8 +86,8 @@ const packages = [
   {
     name: "Open Air Photo Booth",
     desc: "Classic prints with modern sharing features.",
-    rates: { "2h": "35,000", "3h": "45,000", "4h": "55,000" },
-    extraHour: "10,000",
+    rates: { "2h": "350", "3h": "450", "4h": "550" },
+    extraHour: "80",
     features: [
       "Unlimited digital pictures",
       "150 Instant Prints included",
@@ -104,8 +104,8 @@ const packages = [
   {
     name: "360° Video Booth",
     desc: "Viral slow-motion 360° video experience.",
-    rates: { "2h": "45,000", "3h": "55,000", "4h": "65,000" },
-    extraHour: "10,000",
+    rates: { "2h": "450", "3h": "550", "4h": "650" },
+    extraHour: "80",
     features: [
       "Unlimited 360° Videos",
       "Personalized Template",
@@ -122,8 +122,8 @@ const packages = [
   {
     name: "Vogue Magazine Box",
     desc: "Life-size magazine cover showstopper.",
-    rates: { "2h": "75,000", "3h": "100,000", "4h": "125,000" },
-    extraHour: "25,000",
+    rates: { "2h": "750", "3h": "1,000", "4h": "1,250" },
+    extraHour: "150",
     features: [
       "Unlimited digital pictures",
       "Vogue Magazine Headline",
@@ -137,10 +137,10 @@ const packages = [
 ];
 
 const faqs = [
-  { q: "How much does a photo booth rental cost in Pakistan?", a: "Our photo booth rental packages in Pakistan start at competitive rates and vary based on the booth type, rental duration, event city, and customisation requirements. Fill out our quote form to receive a custom price tailored to your event." },
+  { q: "How much does a photo booth rental cost in the UK?", a: "Our photo booth rental packages in the UK start at competitive rates and vary based on the booth type, rental duration, event city, and customisation requirements. Fill out our quote form to receive a custom price tailored to your event." },
   { q: "Are there any hidden charges?", a: "No. Our quotes are fully transparent. Any add-ons or optional extras are communicated upfront before booking confirmation." },
-  { q: "Do you offer discounts for multi-function bookings?", a: "Yes! If you're booking a photo booth for multiple functions (e.g., mehndi, baraat, and walima), we offer special bundled pricing. Get in touch to discuss your requirements." },
-  { q: "How do we pay?", a: "We accept bank transfers, Easypaisa, JazzCash, and cash payments. A deposit is required to confirm your booking." }
+  { q: "Do you offer discounts for multi-function bookings?", a: "Yes! If you're booking a photo booth for multiple days or complex corporate milestones, we offer special bundled pricing. Get in touch to discuss your requirements." },
+  { q: "How do we pay?", a: "We accept secure credit cards, bank transfers, Stripe, PayPal, and invoice-payments. A deposit is required to confirm your booking." }
 ];
 
 export default function PricingClient() {
@@ -192,7 +192,7 @@ export default function PricingClient() {
             transition={{ duration: 1.2, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
             className="text-base md:text-xl text-foreground/80 mb-10 max-w-3xl mx-auto font-light leading-relaxed"
           >
-            Transparent pricing for the best photo booth experience in Pakistan. Choose your booth type and duration below.
+            Transparent pricing for the best photo booth experience in the UK. Choose your booth type and duration below.
           </motion.p>
 
           <motion.div
@@ -243,10 +243,10 @@ export default function PricingClient() {
                   {/* Pricing Display */}
                   <div className="mb-6">
                     <div className="flex items-baseline gap-1">
-                      <span className="text-3xl font-extrabold text-white">Rs {plan.rates[selectedHours[plan.name] as keyof typeof plan.rates]}</span>
+                      <span className="text-3xl font-extrabold text-white">£{plan.rates[selectedHours[plan.name] as keyof typeof plan.rates]}</span>
                       <span className="text-white/40 text-xs font-medium italic">for {selectedHours[plan.name]}</span>
                     </div>
-                    <p className="text-brand-neon/80 text-[10px] font-bold mt-1 tracking-wider uppercase">+ Rs {plan.extraHour} per extra hour</p>
+                    <p className="text-brand-neon/80 text-[10px] font-bold mt-1 tracking-wider uppercase">+ £{plan.extraHour} per extra hour</p>
                   </div>
 
                   {/* Hour Switcher */}
@@ -361,21 +361,21 @@ export default function PricingClient() {
 
            <div className="mb-12">
              <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
-               {addonCategories.find(c => c.featured)?.items.map((item, idx) => (
+                {addonCategories.find(c => c.featured)?.items.map((item, idx) => (
                  <Link
-                   key={item.id}
-                   href={`/get-a-quote?addon=${item.id}`}
-                   className="group relative aspect-[4/5] rounded-[2.5rem] overflow-hidden cursor-pointer border-2 border-white/5 hover:border-brand-neon transition-all duration-500 block"
-                 >
-                   <Image src={item.image || ""} alt={item.name} fill className="object-cover transition-transform duration-700 group-hover:scale-110" />
-                   <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent" />
-                   <div className="absolute inset-x-0 bottom-0 p-8">
-                     <h4 className="text-xl font-bold text-white mb-1">{item.name}</h4>
-                     <p className="text-white/60 text-xs mb-4">{item.desc}</p>
-                     <p className="text-2xl font-black text-white">Rs {item.price}</p>
-                   </div>
-                 </Link>
-               ))}
+                    key={item.id}
+                    href={`/get-a-quote?addon=${item.id}`}
+                    className="group relative aspect-[4/5] rounded-[2.5rem] overflow-hidden cursor-pointer border-2 border-white/5 hover:border-brand-neon transition-all duration-500 block"
+                  >
+                    <Image src={item.image || ""} alt={item.name} fill className="object-cover transition-transform duration-700 group-hover:scale-110" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent" />
+                    <div className="absolute inset-x-0 bottom-0 p-8">
+                      <h4 className="text-xl font-bold text-white mb-1">{item.name}</h4>
+                      <p className="text-white/60 text-xs mb-4">{item.desc}</p>
+                      <p className="text-2xl font-black text-white">£{item.price}</p>
+                    </div>
+                  </Link>
+                ))}
              </div>
            </div>
 
@@ -395,7 +395,7 @@ export default function PricingClient() {
                        </div>
                        <div>
                          <h4 className="text-sm font-bold text-white">{item.name}</h4>
-                         <p className="text-brand-neon text-xs font-black">Rs {item.price}</p>
+                         <p className="text-brand-neon text-xs font-black">£{item.price}</p>
                        </div>
                      </Link>
                    ))}
@@ -414,7 +414,7 @@ export default function PricingClient() {
               <div>
                 <h2 className="text-3xl md:text-5xl font-extrabold mb-6 text-white">Service Areas</h2>
                 <p className="text-white/60 mb-10 leading-relaxed text-lg font-light">
-                  Our premium photo booth rentals are available across all major cities in Pakistan. We provide a full-service experience including delivery, setup, and a professional attendant.
+                  Our premium photo booth rentals are available across all major cities in the UK. We provide a full-service experience including delivery, setup, and a professional attendant.
                 </p>
                 <Link href="/contact-us" className="inline-flex items-center gap-3 px-8 py-4 bg-brand-neon text-white rounded-full font-bold text-sm tracking-widest uppercase hover:bg-brand-glow transition-all">
                    Contact For Your City <ArrowRight size={16} />
@@ -423,10 +423,10 @@ export default function PricingClient() {
 
               <div className="grid grid-cols-2 gap-4">
                 {[
-                  { name: "Karachi", href: "/photo-booth-rental-karachi", img: "/karachi_cityscape_photo_booth_1777593495920.png" },
-                  { name: "Lahore", href: "/lahore-photo-booth-rental", img: "/lahore_cityscape_photo_booth_1777593523477.png" },
-                  { name: "Islamabad", href: "/islamabad-photo-booth-rental", img: "/islamabad_cityscape_photo_booth_1777593552039.png" },
-                  { name: "Multan", href: "/photo-booth-rental-multan", img: "/multan_cityscape_photo_booth_1777593576583.png" }
+                  { name: "London", href: "/photo-booth-rental-london", img: "/karachi_cityscape_photo_booth_1777593495920.png" },
+                  { name: "Birmingham", href: "/photo-booth-rental-birmingham", img: "/lahore_cityscape_photo_booth_1777593523477.png" },
+                  { name: "Manchester", href: "/photo-booth-rental-manchester", img: "/islamabad_cityscape_photo_booth_1777593552039.png" },
+                  { name: "Leeds", href: "/photo-booth-rental-leeds", img: "/multan_cityscape_photo_booth_1777593576583.png" }
                 ].map((city) => (
                   <Link key={city.name} href={city.href} className="relative flex flex-col p-6 bg-[#0d0d0d] border border-white/10 rounded-3xl hover:border-brand-neon/40 transition-all group overflow-hidden h-40 items-center justify-center text-center">
                     <Image src={city.img} alt={city.name} fill className="object-cover opacity-20 group-hover:opacity-40 transition-opacity" />

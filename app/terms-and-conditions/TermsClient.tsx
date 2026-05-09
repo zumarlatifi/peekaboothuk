@@ -9,7 +9,7 @@ export default function TermsClient() {
       title: "1. Booking & Confirmation",
       content: [
         "A booking is confirmed only upon receipt of a signed booking form and the required deposit.",
-        "The deposit amount is specified in your custom quote and is non-refundable unless Peek-A-Booth PK cancels the booking.",
+        "The deposit amount is specified in your custom quote and is non-refundable unless Peek-A-Booth UK cancels the booking.",
         "The remaining balance is due on or before the event date, as specified in your booking confirmation.",
         "Date changes are subject to availability and must be requested at least 14 days before the original event date."
       ]
@@ -20,7 +20,7 @@ export default function TermsClient() {
         "Cancellations made more than 14 days before the event: Full deposit is forfeited; no additional charge.",
         "Cancellations made within 7–14 days of the event: 50% of the total booking value is charged.",
         "Cancellations made within 7 days of the event: 100% of the total booking value is charged.",
-        "In the event that Peek-A-Booth PK is unable to fulfil a booking due to unforeseen circumstances, a full refund of all payments made will be provided."
+        "In the event that Peek-A-Booth UK is unable to fulfil a booking due to unforeseen circumstances, a full refund of all payments made will be provided."
       ]
     },
     {
@@ -35,15 +35,15 @@ export default function TermsClient() {
     {
       title: "4. Photo & Video Usage",
       content: [
-        "By booking our services, the client grants Peek-A-Booth PK permission to use event photos and videos for marketing purposes (website, social media, promotional material) unless a written opt-out is provided before the event date.",
-        "All photos and videos remain the intellectual property of Peek-A-Booth PK unless otherwise agreed in writing.",
+        "By booking our services, the client grants Peek-A-Booth UK permission to use event photos and videos for marketing purposes (website, social media, promotional material) unless a written opt-out is provided before the event date.",
+        "All photos and videos remain the intellectual property of Peek-A-Booth UK unless otherwise agreed in writing.",
         "Clients are granted a non-exclusive licence to use event media for personal purposes."
       ]
     },
     {
       title: "5. Liability",
       content: [
-        "Peek-A-Booth PK is not liable for any indirect, incidental, or consequential loss arising from the use of our services.",
+        "Peek-A-Booth UK is not liable for any indirect, incidental, or consequential loss arising from the use of our services.",
         "Our maximum liability in any claim is limited to the total amount paid for the specific booking.",
         "We are not responsible for delays or failures caused by circumstances beyond our reasonable control (force majeure)."
       ]
@@ -51,13 +51,13 @@ export default function TermsClient() {
     {
       title: "6. Service Delivery",
       content: [
-        "Peek-A-Booth PK will make every effort to deliver services as agreed. In the unlikely event of equipment failure, we will implement backup solutions to minimise disruption.",
+        "Peek-A-Booth UK will make every effort to deliver services as agreed. In the unlikely event of equipment failure, we will implement backup solutions to minimise disruption.",
         "Our team will arrive at the venue at the agreed setup time. Any delays on the client's side that reduce setup time are not compensated by extended operation."
       ]
     },
     {
       title: "7. Governing Law",
-      content: "These Terms and Conditions are governed by and construed in accordance with the laws of Pakistan. Any disputes arising from these terms shall be subject to the jurisdiction of the courts of Pakistan."
+      content: "These Terms and Conditions are governed by and construed in accordance with the laws of England and Wales. Any disputes arising from these terms shall be subject to the exclusive jurisdiction of the courts of England and Wales."
     }
   ];
 
@@ -76,7 +76,7 @@ export default function TermsClient() {
           <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight mb-4 uppercase">
             Terms & <span className="text-brand-neon">Conditions</span>
           </h1>
-          <p className="text-white/50">Last updated: {new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })} | Peek-A-Booth PK</p>
+          <p className="text-white/50">Last updated: {new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })} | Peek-A-Booth UK</p>
         </motion.div>
 
         {/* Content */}
@@ -88,7 +88,7 @@ export default function TermsClient() {
         >
           <div className="prose prose-invert max-w-none">
             <p className="text-lg text-white/70 leading-relaxed bg-white/5 border border-white/10 p-6 rounded-2xl">
-              These Terms and Conditions govern the use of Peek-A-Booth PK&apos;s photo booth rental services and website (peekaboothpk.com). By booking our services or using our website, you agree to these terms in full. Please read them carefully before proceeding with a booking.
+              These Terms and Conditions govern the use of Peek-A-Booth UK&apos;s photo booth rental services and website (peekaboothuk.com). By booking our services or using our website, you agree to these terms in full. Please read them carefully before proceeding with a booking.
             </p>
           </div>
 
@@ -130,13 +130,13 @@ export default function TermsClient() {
               For any questions or concerns regarding these Terms, please reach out to our team.
             </p>
             <div className="flex flex-wrap justify-center gap-6">
-              <a href="mailto:info@peekaboothpk.com" className="flex items-center gap-3 bg-white/5 hover:bg-white/10 px-6 py-3 rounded-full transition-all border border-white/10">
+              <a href="mailto:info@peekabooth.co.uk" className="flex items-center gap-3 bg-white/5 hover:bg-white/10 px-6 py-3 rounded-full transition-all border border-white/10">
                 <Mail className="w-4 h-4 text-brand-neon" />
-                <span className="text-sm font-medium">info@peekaboothpk.com</span>
+                <span className="text-sm font-medium">info@peekabooth.co.uk</span>
               </a>
-              <a href="https://wa.me/923260760786" className="flex items-center gap-3 bg-white/5 hover:bg-white/10 px-6 py-3 rounded-full transition-all border border-white/10">
+              <a href="tel:+447700900077" className="flex items-center gap-3 bg-white/5 hover:bg-white/10 px-6 py-3 rounded-full transition-all border border-white/10">
                 <Phone className="w-4 h-4 text-brand-neon" />
-                <span className="text-sm font-medium">+92 326 0760786</span>
+                <span className="text-sm font-medium">+44 7700 900077</span>
               </a>
             </div>
           </div>

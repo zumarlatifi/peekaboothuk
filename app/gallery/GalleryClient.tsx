@@ -7,7 +7,7 @@ import Link from "next/link";
 import Contact from "@/components/sections/Contact";
 import { X, ChevronLeft, ChevronRight, ArrowRight, Star, MapPin, Phone, Instagram } from "lucide-react";
 
-/* ΓöÇΓöÇΓöÇ DATA ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ */
+/* ━━━ DATA ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 
 type Category = "All" | "Weddings" | "Birthdays" | "Corporate" | "Parties" | "360 Booth" | "Open Air" | "Vogue" | "Digital";
 
@@ -21,18 +21,18 @@ interface GalleryItem {
 }
 
 const items: GalleryItem[] = [
-  { id: 1,  src: "/booth-setup-1.jpg", alt: "Wedding Photo Booth Rental USA",       category: "Weddings",  location: "Philadelphia, PA", span: "md:col-span-2 md:row-span-2" },
-  { id: 2,  src: "/booth-setup-2.jpg",                      alt: "Photo Booth Event Gallery 1",          category: "Parties",   location: "Chicago, IL" },
-  { id: 3,  src: "/booth-setup-3.jpg",                 alt: "Vogue Magazine Box Rental",            category: "Corporate", location: "Houston, TX" },
-  { id: 4,  src: "/booth-setup-4.jpg",                      alt: "Photo Booth Event Gallery 2",          category: "Birthdays", location: "Atlanta, GA" },
-  { id: 5,  src: "/booth-setup-5.jpg",                 alt: "Corporate Gala Photo Booth",           category: "Corporate", location: "Los Angeles, CA",  span: "md:col-span-2" },
-  { id: 6,  src: "/booth-setup-6.jpg",             alt: "Premium Photo Booth Setup",            category: "Weddings",  location: "New York, NY" },
-  { id: 7,  src: "/booth-setup-7.jpg",                  alt: "Private Party Photo Booth",            category: "Parties",   location: "Newark, NJ",       span: "md:row-span-2" },
-  { id: 8,  src: "/booth-setup-8.jpg",                      alt: "Photo Booth Event Gallery 3",          category: "Birthdays", location: "Washington, DC" },
-  { id: 9,  src: "/booth-setup-9.jpg",             alt: "Magazine Photo Booth Event",           category: "Corporate", location: "Philadelphia, PA" },
-  { id: 10, src: "/booth-setup-10.jpg",                  alt: "Magazine Photo Box Chicago",           category: "Parties",   location: "Chicago, IL",      span: "md:col-span-2" },
-  { id: 11, src: "/booth-setup-11.jpg",                   alt: "Magazine Photo Box Atlanta",           category: "Weddings",  location: "Atlanta, GA" },
-  { id: 12, src: "/booth-setup-12.jpg",                      alt: "Birthday Celebration Photo Booth",     category: "Birthdays", location: "Houston, TX" },
+  { id: 1,  src: "/booth-setup-1.jpg", alt: "Wedding Photo Booth Rental UK",       category: "Weddings",  location: "London, UK", span: "md:col-span-2 md:row-span-2" },
+  { id: 2,  src: "/booth-setup-2.jpg",                      alt: "Photo Booth Event Gallery 1",          category: "Parties",   location: "London, UK" },
+  { id: 3,  src: "/booth-setup-3.jpg",                 alt: "Vogue Magazine Box Rental",            category: "Corporate", location: "Birmingham, UK" },
+  { id: 4,  src: "/booth-setup-4.jpg",                      alt: "Photo Booth Event Gallery 2",          category: "Birthdays", location: "Birmingham, UK" },
+  { id: 5,  src: "/booth-setup-5.jpg",                 alt: "Corporate Gala Photo Booth",           category: "Corporate", location: "Manchester, UK",  span: "md:col-span-2" },
+  { id: 6,  src: "/booth-setup-6.jpg",             alt: "Premium Photo Booth Setup",            category: "Weddings",  location: "Manchester, UK" },
+  { id: 7,  src: "/booth-setup-7.jpg",                  alt: "Private Party Photo Booth",            category: "Parties",   location: "Leeds, UK",       span: "md:row-span-2" },
+  { id: 8,  src: "/booth-setup-8.jpg",                      alt: "Photo Booth Event Gallery 3",          category: "Birthdays", location: "Leeds, UK" },
+  { id: 9,  src: "/booth-setup-9.jpg",             alt: "Magazine Photo Booth Event",           category: "Corporate", location: "London, UK" },
+  { id: 10, src: "/booth-setup-10.jpg",                  alt: "Magazine Photo Box London",           category: "Parties",   location: "London, UK",      span: "md:col-span-2" },
+  { id: 11, src: "/booth-setup-11.jpg",                   alt: "Magazine Photo Box Birmingham",       category: "Weddings",  location: "Birmingham, UK" },
+  { id: 12, src: "/booth-setup-12.jpg",                      alt: "Birthday Celebration Photo Booth",     category: "Birthdays", location: "Manchester, UK" },
 ];
 
 const TABS: Category[] = ["All", "Weddings", "Birthdays", "Corporate", "Parties", "360 Booth", "Open Air", "Vogue", "Digital"];
@@ -43,7 +43,7 @@ const fadeUp = {
 };
 const stagger = { hidden: {}, show: { transition: { staggerChildren: 0.08 } } };
 
-/* ΓöÇΓöÇΓöÇ MODAL ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ */
+/* ━━━ MODAL ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 
 function Modal({ items, index, onClose, onPrev, onNext }: {
   items: GalleryItem[];
@@ -99,7 +99,7 @@ function Modal({ items, index, onClose, onPrev, onNext }: {
   );
 }
 
-/* ΓöÇΓöÇΓöÇ GALLERY ITEM ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ */
+/* ━━━ GALLERY ITEM ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 
 function GalleryCard({ item, onClick }: { item: GalleryItem; onClick: () => void }) {
   return (
@@ -141,7 +141,7 @@ function GalleryCard({ item, onClick }: { item: GalleryItem; onClick: () => void
   );
 }
 
-/* ΓöÇΓöÇΓöÇ MAIN ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ */
+/* ━━━ MAIN ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 
 export default function GalleryClient() {
   const [activeTab, setActiveTab] = useState<Category>("All");
@@ -195,7 +195,7 @@ export default function GalleryClient() {
             transition={{ duration: 1.2, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
             className="text-base md:text-xl text-foreground/80 mb-10 max-w-3xl mx-auto font-light leading-relaxed"
           >
-            Scroll through hundreds of stunning photos and videos captured at our photo booth events across Pakistan. Every image tells a story.
+            Scroll through hundreds of stunning photos and videos captured at our photo booth events across the UK. Every image tells a story.
           </motion.p>
 
           <motion.div
@@ -216,7 +216,7 @@ export default function GalleryClient() {
 
       </section>
 
-      {/* ΓöÇΓöÇ SPOTLIGHT STATS ΓöÇΓöÇ */}
+      {/* ━━ SPOTLIGHT STATS ━━ */}
       <section className="py-10 bg-[#050505] border-y border-white/5">
         <div className="container mx-auto px-6 max-w-6xl">
           <motion.div initial="hidden" whileInView="show" viewport={{ once: true }} variants={stagger} className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
@@ -235,7 +235,7 @@ export default function GalleryClient() {
         </div>
       </section>
 
-      {/* ΓöÇΓöÇ GALLERY ΓöÇΓöÇ */}
+      {/* ━━ GALLERY ━━ */}
       <section id="gallery" className="py-16 md:py-20 bg-black">
         <div className="container mx-auto px-6 max-w-7xl">
 
@@ -283,7 +283,7 @@ export default function GalleryClient() {
         </div>
       </section>
 
-      {/* ΓöÇΓöÇ FEATURED CTA BAND ΓöÇΓöÇ */}
+      {/* ━━ FEATURED CTA BAND ━━ */}
       <section className="py-16 md:py-20 bg-[#050505] border-t border-white/5">
         <div className="container mx-auto px-6 max-w-6xl">
           <div className="relative rounded-[2rem] overflow-hidden border border-brand-neon/20 shadow-[0_0_60px_rgba(247,54,168,0.08)]">
@@ -298,7 +298,7 @@ export default function GalleryClient() {
                   Book Your Photo Booth Today!
                 </h2>
                 <p className="text-white/60 text-sm max-w-md leading-relaxed">
-                  Every photo in our gallery represents a real event where Peek-A-Booth PK delivered an unforgettable experience. Your event could be next!
+                  Every photo in our gallery represents a real event where Peek-A-Booth UK delivered an unforgettable experience. Your event could be next!
                 </p>
               </div>
               <div className="flex flex-col gap-4 shrink-0 w-full md:w-auto">
@@ -314,7 +314,7 @@ export default function GalleryClient() {
         </div>
       </section>
 
-      {/* ΓöÇΓöÇ SOCIAL MEDIA ΓöÇΓöÇ */}
+      {/* ━━ SOCIAL MEDIA ━━ */}
       <section className="py-24 bg-black border-t border-white/5 text-center">
         <div className="container mx-auto px-6 max-w-4xl">
           <Instagram className="w-12 h-12 text-brand-neon mx-auto mb-6" />
@@ -322,16 +322,16 @@ export default function GalleryClient() {
           <p className="text-white/60 mb-10 leading-relaxed">
             See even more from our events - behind-the-scenes setups, 360 booth videos, guest moments, and more - on our Instagram page.
           </p>
-          <a href="https://instagram.com/peekaboothpk" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white px-8 py-4 rounded-full font-bold transition-all border border-white/10">
-            @peekaboothpk
+          <a href="https://instagram.com/peekaboothuk" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white px-8 py-4 rounded-full font-bold transition-all border border-white/10">
+            @peekaboothuk
           </a>
         </div>
       </section>
 
-      {/* ΓöÇΓöÇ CONTACT ΓöÇΓöÇ */}
+      {/* ━━ CONTACT ━━ */}
       <Contact />
 
-      {/* ΓöÇΓöÇ MODAL ΓöÇΓöÇ */}
+      {/* ━━ MODAL ━━ */}
       <AnimatePresence>
         {modalIndex !== null && (
           <Modal
@@ -346,4 +346,3 @@ export default function GalleryClient() {
     </div>
   );
 }
-

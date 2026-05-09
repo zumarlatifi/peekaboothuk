@@ -72,25 +72,23 @@ const galleryImages = [
 const customTestimonials: TestimonialItem[] = [
   {
     id: 1,
-    name: "Sana H.",
+    name: "Sarah H.",
     avatar: "https://i.pravatar.cc/150?u=sana",
-    text: "The open air photo booth at my daughter's 7th birthday was a dream. All the kids loved the princess theme and the parents took home the cutest printed photos. Peek-A-Booth PK is amazing!"
+    text: "The open air photo booth at my daughter's birthday was a dream. All the kids loved the themed background and the parents took home the cutest printed photos. Peek-A-Booth UK is amazing!"
   },
   {
     id: 2,
-    name: "Hassan A.",
+    name: "Harry A.",
     avatar: "https://i.pravatar.cc/150?u=hassan",
-    text: "The 360 booth at my 21st was INSANE. Everyone was fighting to use it. The slow-mo videos were incredible and I still watch them every week! Highly recommend for any milestone birthday."
+    text: "The 360 booth at my milestone birthday was INSANE. Everyone was fighting to use it. The slow-mo videos were incredible and I still watch them! Highly recommend for any milestone birthday."
   }
 ];
 
 const faqs = [
-  { q: "Which photo booth is best for a birthday party?", a: "It depends on the type of party! For high-energy milestone birthdays, the 360 booth is unbeatable. For large family gatherings, the open air booth is ideal. For glamorous ladies' events, the Vogue Magazine booth is perfect." },
+  { q: "Which photo booth is best for a birthday party?", a: "It depends on the type of party! For high-energy milestone birthdays, the 360 booth is unbeatable. For large family gatherings, the open air booth is ideal. For glamorous milestone events, the Vogue Magazine booth is perfect." },
   { q: "Can the birthday photo booth be customised with a specific theme?", a: "Absolutely! We customise every photo booth with the birthday person's name, age, theme colours, and preferred aesthetic - from elegant black-and-white to vibrant and colourful." },
   { q: "Is your photo booth suitable for children's birthday parties?", a: "Yes! We have child-friendly setups with fun themes, appropriate props, and safe equipment. Our attendant ensures a smooth, safe experience for all young guests." }
 ];
-
-/* MAIN COMPONENT */
 
 export default function BirthdayClient() {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
@@ -127,7 +125,7 @@ export default function BirthdayClient() {
             className="text-4xl md:text-5xl lg:text-7xl font-extrabold tracking-tight mb-6 leading-[1.1]"
           >
             Birthday Photo Booth <br className="hidden md:block" />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-brand-glow to-brand-neon">Rental in Pakistan</span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-brand-glow to-brand-neon">Rental in the UK</span>
           </motion.h1>
 
           <motion.p
@@ -136,7 +134,7 @@ export default function BirthdayClient() {
             transition={{ duration: 1.2, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
             className="text-base md:text-xl text-foreground/80 mb-10 max-w-3xl mx-auto font-light leading-relaxed"
           >
-            Birthdays are meant to be celebrated - and Peek-A-Booth PK makes sure every birthday is a party your guests will never forget!
+            Birthdays are meant to be celebrated - and Peek-A-Booth UK makes sure every birthday is a party your guests will never forget!
           </motion.p>
 
           <motion.div
@@ -183,7 +181,7 @@ export default function BirthdayClient() {
               </h2>
               <div className="w-20 h-1 bg-brand-neon rounded-full mb-8" />
               <p className="text-white/70 text-base md:text-lg leading-relaxed mb-6">
-                From children's parties to adult milestone birthdays, our booths offer non-stop entertainment, custom themed prints, fun props, and instant WhatsApp sharing for the digital generation.
+                From children&apos;s parties to adult milestone birthdays, our booths offer non-stop entertainment, custom themed prints, fun props, and instant sharing.
               </p>
             </motion.div>
             
@@ -322,10 +320,10 @@ export default function BirthdayClient() {
           
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              { city: "Karachi", label: "Available for all events", img: "/karachi_cityscape_photo_booth_1777593495920.png", href: "/karachi-photo-booth-rental" },
-              { city: "Lahore", label: "Pakistan's party capital", img: "/lahore_cityscape_photo_booth_1777593523477.png", href: "/lahore-photo-booth-rental" },
-              { city: "Islamabad", label: "Corporate & private events", img: "/islamabad_cityscape_photo_booth_1777593552039.png", href: "/islamabad-photo-booth-rental" },
-              { city: "Multan", label: "Now available!", img: "/multan_cityscape_photo_booth_1777593576583.png", href: "/photo-booth-rental-multan" }
+              { city: "London", label: "Available for all events", img: "/karachi_cityscape_photo_booth_1777593495920.png", href: "/photo-booth-rental-london" },
+              { city: "Birmingham", label: "Premium event experiences", img: "/lahore_cityscape_photo_booth_1777593523477.png", href: "/photo-booth-rental-birmingham" },
+              { city: "Manchester", label: "Corporate & private events", img: "/islamabad_cityscape_photo_booth_1777593552039.png", href: "/photo-booth-rental-manchester" },
+              { city: "Leeds", label: "Now available!", img: "/multan_cityscape_photo_booth_1777593576583.png", href: "/photo-booth-rental-leeds" }
             ].map((study, i) => (
               <Link key={i} href={study.href} className="group relative border border-white/10 hover:border-brand-neon/40 rounded-[2rem] overflow-hidden flex flex-col items-center justify-center text-center h-48 transition-all shadow-[0_0_0_rgba(247,54,168,0)] hover:shadow-[0_0_30px_rgba(247,54,168,0.15)] cursor-pointer bg-[#0a0a0a]">
                 <Image src={study.img} alt={study.city} fill className="object-cover opacity-20 group-hover:opacity-40 transition-opacity" />
@@ -377,4 +375,3 @@ export default function BirthdayClient() {
     </div>
   );
 }
-

@@ -29,7 +29,7 @@ export default function ContactClient() {
             transition={{ duration: 1, delay: 0.3 }}
             className="text-brand-neon text-xs font-bold tracking-[0.4em] uppercase mb-6"
           >
-            Contact Peek-A-Booth PK
+            Contact Peek-A-Booth UK
           </motion.p>
 
           <motion.h1
@@ -70,7 +70,7 @@ export default function ContactClient() {
 
       <div id="contact-info" />
 
-      {/* ΓöÇΓöÇ CONTACT INFO CARDS ΓöÇΓöÇ */}
+      {/* ━━ CONTACT INFO CARDS ━━ */}
       <section className="py-16 bg-black relative z-10">
         <div className="container mx-auto px-6 max-w-7xl">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -82,7 +82,7 @@ export default function ContactClient() {
               </div>
               <h3 className="text-lg font-bold mb-2">WhatsApp</h3>
               <p className="text-white/50 text-sm mb-4">Monday to Sunday, 9am - 9pm</p>
-              <a href="https://wa.me/923260760786" target="_blank" rel="noreferrer" className="text-brand-neon font-bold text-sm hover:text-brand-glow transition-colors">Chat Directly →</a>
+              <a href="https://wa.me/447700900077" target="_blank" rel="noreferrer" className="text-brand-neon font-bold text-sm hover:text-brand-glow transition-colors">Chat Directly →</a>
             </motion.div>
 
             {/* Email */}
@@ -91,8 +91,8 @@ export default function ContactClient() {
                 <Mail className="w-6 h-6 text-brand-neon" />
               </div>
               <h3 className="text-lg font-bold mb-2">Email</h3>
-              <p className="text-white/50 text-sm mb-4">info@peekaboothpk.com</p>
-              <a href="mailto:info@peekaboothpk.com" className="text-brand-neon font-bold text-sm hover:text-brand-glow transition-colors">Send Email →</a>
+              <p className="text-white/50 text-sm mb-4">info@peekabooth.co.uk</p>
+              <a href="mailto:info@peekabooth.co.uk" className="text-brand-neon font-bold text-sm hover:text-brand-glow transition-colors">Send Email →</a>
             </motion.div>
 
             {/* Service Areas */}
@@ -102,7 +102,7 @@ export default function ContactClient() {
               </div>
               <h3 className="text-lg font-bold mb-2">Service Areas</h3>
               <div className="flex flex-wrap gap-x-4 gap-y-2 mt-4">
-                {["Karachi", "Lahore", "Islamabad", "Multan"].map(city => (
+                {["London", "Birmingham", "Manchester", "Leeds"].map(city => (
                   <span key={city} className="bg-white/5 border border-white/10 px-4 py-2 rounded-xl text-xs font-bold tracking-widest uppercase">{city}</span>
                 ))}
               </div>
@@ -112,7 +112,7 @@ export default function ContactClient() {
         </div>
       </section>
 
-      {/* ΓöÇΓöÇ CONTACT FORM ΓöÇΓöÇ */}
+      {/* ━━ CONTACT FORM ━━ */}
       <section className="py-24 bg-[#050505] border-t border-white/5">
         <div className="container mx-auto px-6 max-w-7xl">
           <div className="text-center mb-16">
@@ -120,14 +120,13 @@ export default function ContactClient() {
             <p className="text-white/50 mt-4 max-w-xl mx-auto">Fill in the form below and we&apos;ll get back to you with all the information you need, typically within a few hours.</p>
           </div>
           
-          {/* We reuse the Contact section component here as it already has the form and state handling */}
           <div className="max-w-4xl mx-auto">
              <Contact hideHeader />
           </div>
         </div>
       </section>
 
-      {/* ΓöÇΓöÇ FAQ TEASER ΓöÇΓöÇ */}
+      {/* ━━ FAQ TEASER ━━ */}
       <section className="py-24 bg-black border-t border-white/5 relative overflow-hidden">
         <div className="container mx-auto px-6 max-w-4xl relative z-10 text-center">
           <h2 className="text-3xl md:text-4xl font-extrabold uppercase tracking-tight mb-6">Looking for <span className="text-brand-neon">Answers?</span></h2>
